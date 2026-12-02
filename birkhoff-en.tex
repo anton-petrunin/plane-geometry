@@ -29,31 +29,61 @@ pdfauthor={\theauthors}
 We present a way to characterize the Euclidean and Lobachevsky planes metrically, starting with geodesic segments and imposing conditions on isometries.
 \end{abstract}
 
-We assume that the reader is not afraid of metric spaces.
+We assume that the reader is not afraid of metric spaces and has an idea about non-Euclidean geometry.
+Understanding the statement in the following theorem of Birger Iversen \cite[p.~ix]{iversen} should be sufficient.
+We allow a Lobachevsky plane to have any constant negative curvature, so rescaling one gives another.
+The Lobachevsky plane with of curvature $-1$ is usually called \emph{hyperbolic plane},
+so a Lobachevsky plane is a rescaling of the hyperbolic plane.
+
+Let us fix terminology.
+An \emph{isometry} is a bijective distance-preserving map between metric spaces.
+A metric space $M$ is \emph{nontrivial} if it has at least two points.
+A subset of $M$ is called a \emph{line} if it admits an isometry to the real line~$\RR$;
+here we assume that $\RR$ comes with the standard metric.
+
+The theorem also uses \emph{connected component} of a subset $S\subset M$.
+This notion is defined in any text book in topology;
+understanding that \textit{two points lie in the same connected component of $S$ if they can be joint by a continuous path in $S$} should be sufficient for our purposes.
+
+\begin{thm}{Iversen's classification theorem}
+A nontrivial metric space $M$ is isometric to a Euclidean or Lobachevsky plane if it meets the following conditions:
+
+\smallskip
+
+\noindent\textsc{incidence axiom.}
+Thru two distinct points of $M$ there passes a unique line.
+
+\smallskip
+
+\noindent\textsc{reflection axiom.}
+The complement of a given line in $M$ has two connected
+components, and there exists an isometry $\sigma$ of $M$ which fixes the points of the line, but interchanges the two connected components of its complement.
+
+\end{thm}
+
+Now let us formulate our result and then explain its terminology.
 
 \begin{thm}{Theorem}\label{thm:main}
 A nontrivial 3-point-homogeneous geodesic space in which any two distinct points are fixed by exactly one nonidentity isometry is isometric to a Euclidean or Lobachevsky plane.
 \end{thm}
 
-We allow a Lobachevsky plane to have any constant negative curvature, so rescaling one gives another.
-Let us spell out the other terms.
-
-A space is \emph{nontrivial} if it has at least two points.
-
 A \emph{geodesic} in a metric space $M$ is a distance-preserving map from a real interval to $M$.
-The image of a geodesic with endpoints $x$ and $y$ will be denoted by $[xy]$; we also call it a \emph{geodesic}.
+The image of a geodesic will be also call it a \emph{geodesic}; so, line is a special case of geodesic.
+A geodesic with endpoints $x$ and $y$ will be denoted by $[xy]$.
 If any two points in $M$ can be joined by a geodesic, then $M$ is called a \emph{geodesic space}.
-%Thus the geodesic condition is a weakened form of Euclid's first postulate: \textit{a straight line can be drawn from any point to any point}.
 
-An \emph{isometry} of $M$ is a bijection from $M$ to itself that preserves distances.
-Three-point homogeneity is essentially the side-side-side congruence criterion.
 A metric space $M$ is \emph{3-point-homogeneous} if for any points $x_1$, $x_2$, $x_3$, $y_1$, $y_2$, $y_3\in M$ the equalities $|x_i-x_j|=|y_i-y_j|$ for all $i$ and $j$ imply that some isometry of $M$ sends $x_i$ to $y_i$ for each~$i$.
 Here $|p-q|$ denotes the distance between points $p,q\in M$.
 The points in a triple need not be distinct; in particular, 3-point homogeneity implies 2-point homogeneity and ordinary (1-point) homogeneity.
+Thus 3-point-homogeneity is essentially the side-side-side congruence criterion.
 
 In a Euclidean or Lobachevsky plane, the only nonidentity isometry fixing two distinct points is reflection in the line thru them.
 Thus the last condition of the theorem can be regarded as the \emph{unique reflection axiom}.
-The round sphere is also 3-point-homogeneous, but its antipodal points are fixed by infinitely many isometries.
+
+It is instructive to check that the Euclidean space, round sphere, and the real line are 3-point-homogeneous, but non of them meet the unique reflection axiom.
+For the Euclidean space any two points are fixed by an infinite set of isometries;
+the same hold for a pair of antipodal points in the sphere.
+For the real line any isometry fixing two points is an identity, and this also violates the unique reflection axiom.
 
 Since doubling distances changes the curvature of a Lobachevsky plane, adding the following \emph{self-similarity axiom} produces a characterization of the Euclidean plane:
 
@@ -63,15 +93,16 @@ Since doubling distances changes the curvature of a Lobachevsky plane, adding th
 
 \medskip
 
-The theorem provides a metric axiomatization of plane geometry.
-A similar system was developed by Birger Iversen \cite{iversen}.
-Both systems are built on metric spaces and their symmetries.
-Iversen assumes that any two distinct points lie on a unique line (an isometric copy of $\RR$), and we prove this --- this is the main difference.
+Both theorems belong to the branch of foundations of geometry that consider axiomatizations built on metric spaces.
+The key contributions to this area were made by
+Herbert Busemann~\cite{busemann},
+Garrett Birkhoff~\cite{birkhoff1944},
+and Jacques Tits~\cite{tits}.
 
-Our proof is based on Iversen's classification theorem, which is stated at the very end.
-This note was prompted by another result of ours~\cite{lebedeva-petrunin}.%%%???
-
-
+Comparing to Iversen's theorem, we starts at more basic notions.
+Iversen assumes that any two distinct points lie on a unique line, and we prove this --- this is the main difference between our theorem.
+Our proof is based on Iversen's theorem.
+This note was prompted by another result of ours~\cite{lebedeva-petrunin}.
 
 \section*{Proof}
 
@@ -245,23 +276,7 @@ If $x\in V$, then $[vx]\subset V$ by the triangle inequality.
 Thus $V$ and $\sigma(V)$ are connected disjoint open sets covering $M\setminus\ell$, so they are its two components, and $\sigma$ swaps them.
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
-Thus $M$ meets the assumptions in the following theorem of Birger Iversen~\cite[p.~ix]{iversen}.
-
-\begin{thm}{Classification theorem}
-A nontrivial metric space $M$ is isometric to a Euclidean or Lobachevsky plane if it meets the following conditions:
-
-\smallskip
-
-\noindent\textsc{incidence axiom.}
-Thru two distinct points of $M$ there passes a unique line.
-
-\smallskip
-
-\noindent\textsc{reflection axiom.}
-The complement of a given line in $M$ has two connected
-components, and there exists an isometry $\sigma$ of $M$ which fixes the points of the line, but interchanges the two connected components of its complement.
-
-\end{thm}
+Thus $M$ meets the assumptions in Iversen's classification theorem stated in the introduction.
 
 \parit{We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.}
 
