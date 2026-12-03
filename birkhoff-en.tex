@@ -40,8 +40,8 @@ A metric space $M$ is \emph{nontrivial} if it has at least two points.
 A subset of $M$ is called a \emph{line} if it is isometric to the real line~$\RR$;
 here we assume that $\RR$ comes with the standard metric.
 
-The theorem also uses the notion of a \emph{connected component} of a subset $S\subset M$.
-This notion is defined in any topology textbook, but an intuitive idea of connectedness should be sufficient.
+The theorem also uses the notion of a \emph{connected component} of a subset of $M$.
+This notion is defined in any topology textbook, but an intuitive idea of connectedness should be sufficient --- think of the connected components as its maximal connected pieces of the subset.
 
 \begin{thm}{Iversen's classification theorem}
 A nontrivial metric space $M$ is isometric to a Euclidean or hyperbolic plane if it meets the following conditions:
@@ -87,14 +87,13 @@ In a Euclidean or hyperbolic plane, the only nonidentity isometry fixing two dis
 Thus this condition can be regarded as the \emph{unique reflection axiom}.
 
 It is instructive to check that Euclidean space, the round sphere, and the real line are 3-point-homogeneous, but none of them satisfy the unique reflection axiom.
-For the Euclidean space any two points are fixed by an infinite set of isometries;
+In Euclidean space, infinitely many isometries fix any two distinct points;
 the same holds for a pair of antipodal points on the sphere (and only for them).
-For the real line any isometry fixing two distinct points is the identity, and this also violates the unique reflection axiom.
+On the real line, any isometry fixing two distinct points is the identity, and this also violates the unique reflection axiom.
 
-Note that our theorem does not assume exitence of lines --- they will have to be bult in the proof.
-Also our axiomatization is rests on pure metric terms; in particular, connectedness is not used directly.
+Note that we do not assume that lines exist, so we will have to construct them in the proof.
 
-Note that Euclidean is plane is self-similar, but
+The Euclidean plane is self-similar, but
 doubling distances changes the curvature of a hyperbolic plane.
 Thus adding the following \emph{self-similarity axiom} produces a characterization of the Euclidean plane:
 
@@ -119,7 +118,7 @@ Our note was prompted by the result in~\cite{lebedeva-petrunin}.
 \centering
 \vskip-8mm
 \includegraphics{mppics/pic-10}
-\caption{}
+\caption{Two possible positions of a point.}
 \vskip-0mm
 \end{wrapfigure}
 
@@ -173,7 +172,7 @@ $\iota$ sending $x\mapsto \bar x$, $y\mapsto \bar y$, and $n_1\mapsto m_1$.
 Note that $m_3=\iota(n_2)$ is also a midpoint of $p$ and $q$.
 Indeed,
 \[|p-m_3|\le |p-\bar x|+|\bar x-m_3|=\tfrac12\cdot|p-q|.\]
-Similarly, we get $|p-m_3|\le \tfrac12\cdot|p-q|$, and by the triangle inequality, we have equalities in both cases.
+Similarly, we get $|q-m_3|\le \tfrac12\cdot|p-q|$, and by the triangle inequality, we have equalities in both cases.
 
 Note that $m_3\ne m_1$ and $m_3\ne m_2$; the latter follows since
 \[|m_3-m_1|\le |x-y|<\eps_0=|m_1-m_2|.\]
@@ -204,20 +203,24 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 
 \parbf{Lines.}
 Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, by 2-point homogeneity we can align a short final segment of a geodesic with the start of another geodesic.
+Indeed, by 2-point homogeneity we can align a short initial segment of a geodesic with one of the end segments of a local geodesic.
 By local uniqueness, they agree on the overlap, giving a locally geodesic extension.
 This way, we can extend a given local geodesic by a fixed length in both directions.
-Repeating this construction step by step produces the requred local geodesic defined on all of $\RR$.
+Repeating this construction step by step produces the required local geodesic defined on all of $\RR$.
 
-So far we do not claim that $\gamma$ is has no self-intersections; for example it might close up, like a great circle on the sphere.
+So far we do not claim that $\gamma$ is has no self-intersections;
+at this point $\gamma$ might still close up, like a great circle on the sphere.
 
-\begin{thm}{Observation}
-Local geodesic $\gamma\colon\mathbb R\to M$ is uniquely determined by any of its nontrivial segments.
-\end{thm}
+\medskip
 
-Indeed, suppose that another local geodesic $\gamma'\colon\mathbb R\to M$ coinsides with $\gamma$ on a nontrivial segments.
-Let us start in this segment and follow $\gamma$ untill it branches from $\gamma'$.
-Since small neighborhoods of $\gamma$ and $\gamma'$ of the branching point are geodesics, we arrive at a contradiction with the absence of branching.
+\noindent\textsc{Observation.}
+\textit{Two local geodesics defined on $\RR$ that agree on a nontrivial interval agree everywhere.}
+
+\medskip
+
+Indeed, suppose two local geodesic $\gamma,\gamma'\colon\mathbb R\to M$ agree on a nontrivial segments.
+Follow this segment to a branching point.
+Since small neighborhoods of $\gamma$ and $\gamma'$ are geodesics, we arrive at a contradiction with the absence of branching.
 
 Let $d$ be the diameter of $M$; we will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
@@ -277,6 +280,14 @@ Thus the incidence axiom holds.
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
 
+\begin{wrapfigure}{r}{40mm}
+\centering
+\vskip-4mm
+\includegraphics{mppics/pic-120}
+\caption{Equidistant line.}
+\vskip-0mm
+\end{wrapfigure}
+
 \parbf{Half-planes.}
 The first part of the following argument was already used by Benjamin Kagan~\cite[Satz~30]{kagan1902}.
 
@@ -284,14 +295,6 @@ We can choose two geodesics $[pv]$ and $[pw]$ of equal length on distinct lines.
 Indeed, since $M$ is nontrivial, it contains a line.
 The reflection in this line moves some point $w$, which must lie off the line.
 Now choose $p$ on the line and take $v$ on it so that $|p-v|=|p-w|$.
-
-\begin{wrapfigure}{r}{40mm}
-\centering
-\vskip-0mm
-\includegraphics{mppics/pic-120}
-\caption{Equidistant line.}
-\vskip-0mm
-\end{wrapfigure}
 
 Let $m$ be the midpoint of $[vw]$.
 Since $[pv]$ and $[pw]$ lie on distinct lines, $m\ne p$.
@@ -302,6 +305,7 @@ We claim that $\ell$ consists of all points equidistant from $v$ and $w$.
 For $x\in\ell$, we have $|x-v|=|x-w|$ since $\sigma$ fixes $x$ and swaps $v$ and~$w$.
 This common distance varies continuously with $x$;
 it equals $r_0=\tfrac12\cdot|v-w|$ at~$m$ and tends to infinity along either half-line from $m$.
+Thus for each $r>r_0$, each half-line contains a point at distance $r$ from both $v$ and~$w$.
 Since two distances to $v$ and $w$ leave only two possibilities, there is no third.
 For $r=r_0$ there is only the midpoint $m$, and $r<r_0$ is ruled out by the triangle inequality.
 
@@ -315,27 +319,37 @@ By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 Thus $M$ satisfies the hypotheses of Iversen's classification theorem stated in the introduction.
 
 \paragraph{Postscript.}
-The anonyomus referee raised a natural and interesting question:
+The anonymous referee raised a natural and interesting question:
 
 \smallskip
 
-\noindent\hskip2.5em\textit{Can one trade 3-point homogeneity to 2-point homogeneity?}
+\noindent\hskip2.5em\textit{Does 2-point homogeneity suffice?}
 
 \medskip
 
 The answer is negative;
-below we indicate a construction of a 2-point homogeneous space $W$ that meets unique reflection axiom and incidence axiom --- this is more than required.
+below we indicate a construction of
+a weird 2-point-homogeneous geodesic space $W$ satisfying both the unique reflection axiom and the incidence axiom --- this is more than required.
 The example below is not a complete space, and we do not know complete ones;
-Tits' theorem \cite[§ IV.E]{tits} implies that such examples cannot be locally compact.
-The construction is written only for friends of functional analysis, finishing detais requires skills.
+Tits' theorem \cite[IV.E.3.59]{tits} implies that such examples cannot be locally compact.
+Warning: the construction is written for friends of functional analysis, finishing details requires skills.
 
-Given nonzero $h\in L^4[0,1]$, let
+Suppose nonzero $h\in L^4[0,1]$.
+Let
 \[\bar h=h/\|h\|_{L^4}\quad\text{and}\quad \hat h(x)=\int_0^x|\bar h(t)|^4\cdot dt.\]
-Note that $\hat h$ maps $[0,1]$ monotonically onto $[0,1]$ and the map $\sigma_h\colon f\mapsto \bar h\cdot (f\circ \hat h)$ is an isometry of $L^4[0,1]$ and $\sigma_h^{-1}(h)$ is a constant function.
-Furthermore, $\tau_h\colon f\z\mapsto f+h$ is also an isometry.
+Note that $\hat h$ maps $[0,1]$ monotonically onto $[0,1]$ and the map from $L^4[0,1]$ to it self defined by $\sigma_h\colon f\mapsto \bar h\cdot (f\circ \hat h)$ is distance-preserving.
+Furthermore, if $h$ is nonzero almost everywhere, then $\sigma_h$ is an isometry and $\sigma_h^{-1}(\bm{1})=\bar h$; here $\bm{1}$ denotes the constant function $x\mapsto 1$.
+The map $\tau_h\colon f\z\mapsto f+h$ is an isometry of $L^4[0,1]$ for any $h\in L^4[0,1]$.
 The same holds for $\iota\colon f\mapsto f\circ r$, where $r(x)=1-x$.
-Now choose $W$ to be the minimal linear subspace of $L^4[0,1]$ that includes the identity function $e\colon x\mapsto x$ and invariant with respect to $\sigma_h$ for any nonzero $h\in W$.
-The key step is to show that $\iota$ is the unique isometry of $W$ fixing two constant functions.
+Now choose $W$ to be the minimal linear subspace of $L^4[0,1]$ that includes the identity function $e\colon x\mapsto x$ and $\sigma_h(W)=W$ for any nonzero $h\in W$.
+There are two steps: (1) showing that $W$ exists, and (2) showing that $\iota$ is the unique isometry of $W$ fixing two constant functions.
+
+Evidently, the space $W$ is not complete.
+
+\begin{thm}{Open question}
+Are there complete counterexamples?
+\end{thm}
+
 
 
 \parit{We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.}
