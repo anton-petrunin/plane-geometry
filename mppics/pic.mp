@@ -17,11 +17,14 @@ linecap:=butt;
 %filenametemplate "%j-%1c.svg";
 outputformat := "eps";
 
+numeric figscale;
+figscale := 1.2;
+
 
 beginfig(10) 
 save u,p;
 path p[];
-u:=1.2cm;
+u:=figscale*1.2cm;
 
 z.p=origin;
 z.q=(2,0)*u;
@@ -51,7 +54,7 @@ endfig;
 beginfig(20)
 save u,p;
 path p[];
-u:=.45cm;
+u:=figscale*.45cm;
 
 z.p=(-3,0)*u;
 z.q=z.p xscaled -1;
@@ -89,7 +92,7 @@ endfig;
 beginfig(30)
 save u,p;
 path p[];
-u:=1.2cm;
+u:=figscale*1.2cm;
 
 z.x=(-1,0)*u;
 z.y=origin;
@@ -118,7 +121,7 @@ endfig;
 beginfig(40)
 save u,p;
 path p[];
-u:=1.2cm;
+u:=figscale*1.2cm;
 
 z.p=(-1,0)*u;
 z.q=-z.p;
@@ -150,7 +153,7 @@ endfig;
 beginfig(50)
 save u,p;
 path p[];
-u:=1.5cm;
+u:=figscale*1.5cm;
 
 z.x=(-1,0)*u;
 z.y=origin;
@@ -174,7 +177,7 @@ endfig;
 beginfig(60)
 save u,p;
 path p[];
-u:=1cm;
+u:=figscale*1cm;
 
 z.o=origin;
 z.x=(3,1)*u;
@@ -207,7 +210,7 @@ endfig;
 beginfig(70)
 save u,p;
 path p[];
-u:=1cm;
+u:=figscale*1cm;
 
 z.u0=(-1,0)*u;
 z.u1=origin;
@@ -278,7 +281,7 @@ endfig;
 beginfig(80)
 save u,p;
 path p[];
-u:=1cm;
+u:=figscale*1cm;
 
 z.o=origin;
 z.x=(2,.5)*u;
@@ -303,7 +306,7 @@ endfig;
 beginfig(90)
 save u,p;
 path p[];
-u:=1cm;
+u:=figscale*1cm;
 
 z.o=origin;
 z.x=(-4,0)*u;
@@ -340,7 +343,7 @@ endfig;
 beginfig(100)
 save u,p;
 path p[];
-u:=1.2cm;
+u:=figscale*1.2cm;
 
 z.o=origin;
 z.p=(-1,0)*u;
@@ -374,7 +377,7 @@ endfig;
 beginfig(110)
 save u,p;
 path p[];
-u:=1.2cm;
+u:=figscale*1.2cm;
 
 z.o=origin;
 z.p=(-1,0)*u;
@@ -408,7 +411,7 @@ endfig;
 beginfig(120)
 save u,p;
 path p[];
-u:=1cm;
+u:=figscale*1cm;
 
 z.p=origin;
 z.v=(2,0)*u;
