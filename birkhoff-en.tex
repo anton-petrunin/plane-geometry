@@ -28,6 +28,24 @@ pdfauthor={\theauthors}
 We present a way to characterize the Euclidean and hyperbolic planes metrically, starting with geodesic segments and imposing conditions on isometries.
 \end{abstract}
 
+The image is probably familiar, but it worth looking at it again and appreciate its hidden symmetries.
+
+\begin{figure}[h!]
+\centering
+\vskip-0mm
+\includegraphics[scale=0.25]{mppics/H2checkers_334}
+\caption{A tesselation of a hyperbolic plane into congruent triangles with angles $60\degree$, $60\degree$, and $45\degree$ in the conformal disc model.}
+\vskip-0mm
+\end{figure}
+
+We will describe key properties of the Euclidean and hyperbolic planes that distinguish them from other metric spaces; so we are allowed to use only distances and symmetries.
+One condition is the side-side-side congruence condition, which says that two triangles with equal corresponding sides can be aligned by a symmetry.
+The other saying that there is only one nontrivial symmetry fixing a pair of distinct points.
+Finally, we add that any two points can be connected by a line segment.
+This gives an idea of this note, now we turn to a more formal language.
+
+\medskip
+
 We assume that the reader is not afraid of metric spaces and has some idea of non-Euclidean geometry.
 Understanding the statement of the following theorem of Birger Iversen \cite[p.~ix]{iversen} should be sufficient
 (the necessary background is covered in \cite{petrunin}).
@@ -40,8 +58,8 @@ A metric space $M$ is \emph{nontrivial} if it has at least two points.
 A subset of $M$ is called a \emph{line} if it is isometric to the real line~$\RR$;
 here we assume that $\RR$ comes with the standard metric.
 
-The theorem also uses the notion of a \emph{connected component} of a subset of $M$.
-This notion is defined in any topology textbook, but an intuitive idea of connectedness should be sufficient --- think of the connected components as its maximal connected pieces of the subset.
+The theorem also uses the notion of a \emph{connected component} of a set in~$M$.
+This notion is defined in any topology textbook, but an intuitive idea of connectedness should be sufficient for  us --- think of the maximal connected pieces of the set.
 
 \begin{thm}{Iversen's classification theorem}
 A nontrivial metric space $M$ is isometric to a Euclidean or hyperbolic plane if it meets the following conditions:
@@ -78,10 +96,20 @@ so a line is a special case of a geodesic.
 A geodesic with endpoints $x$ and $y$ will be denoted by $[xy]$.
 If any two points in $M$ can be joined by a geodesic, then $M$ is called a \emph{geodesic space}.
 
+For example, a circle is equipped with its chordal metric is not geodesic,
+but the same circle equipped with angular metric is geodesic; the shorterst of two arcs between a two points is a geodesic.
+Note that we do not assume that lines exist, so we will have to construct them in the proof.
+
 A metric space $M$ is \emph{3-point-homogeneous} if for any points $x_1$, $x_2$, $x_3$, $y_1$, $y_2$, $y_3\in M$ the equalities $|x_i-x_j|=|y_i-y_j|$ for all $i$ and $j$ imply that some isometry of $M$ sends $x_i$ to $y_i$ for each~$i$.
 Here $|p-q|$ denotes the distance between points $p,q\in M$.
 The points in a triple need not be distinct; in particular, 3-point homogeneity implies 2-point homogeneity and ordinary (1-point) homogeneity.
-Thus 3-point homogeneity is essentially the side-side-side congruence criterion.
+
+Thus 3-point-homogeneity is essentially the side-side-side congruence criterion.
+It holds in Euclidean space, Euclidean plane, and in the sphere.
+On the other hand it does not hold in the projective plane --- the space of all lines in $\RR^3$ that contain the origin with angular metric.
+Indeed, consider two triples of lines at angle $60\degree$ to each other one triple lies in a plane, and the other triple if formed by extensions of three edges of a regular tetrahedron sharing one vertex. These two triples are isometric, but this isometry cannot be extended to the whole projective plane.
+For more about $k$-point-homogeneity, you may check this question on MathOverflow \cite{petrunin2022}.
+
 
 In a Euclidean or hyperbolic plane, the only nonidentity isometry fixing two distinct points is reflection in the line containing them.
 Thus this condition can be regarded as the \emph{unique reflection axiom}.
@@ -90,8 +118,6 @@ It is instructive to check that Euclidean space, the round sphere, and the real 
 In Euclidean space, infinitely many isometries fix any two distinct points;
 the same holds for a pair of antipodal points on the sphere (and only for them).
 On the real line, any isometry fixing two distinct points is the identity, and this also violates the unique reflection axiom.
-
-Note that we do not assume that lines exist, so we will have to construct them in the proof.
 
 The Euclidean plane is self-similar, but
 doubling distances changes the curvature of a hyperbolic plane.
@@ -104,11 +130,12 @@ Thus adding the following \emph{self-similarity axiom} produces a characterizati
 \medskip
 
 Both theorems belong to the branch of the foundations of geometry that considers axiomatizations built on metric spaces.
-The key contributions to this area were made by
-Herbert Busemann~\cite{busemann},
-Garrett Birkhoff~\cite{birkhoff1944},
-and Jacques Tits~\cite{tits}.
-Our note was prompted by the result in~\cite{lebedeva-petrunin}.
+Two-point homogeneous \textit{locally compact} spaces were classified by Jacques Tits~\cite{tits};
+earlier Herbert Busemann~\cite{busemann} solved an analogous question was for 3-point-homogeneity.
+Herbert Busemann did not assume local compactness, but he used a stronger version of homogeneity~\cite{busemann}.
+We generalized his result in~\cite{lebedeva-petrunin};
+this paper prompted us to write the present note.
+
 
 \section*{Proof}
 
@@ -208,8 +235,7 @@ By local uniqueness, they agree on the overlap, giving a locally geodesic extens
 This way, we can extend a given local geodesic by a fixed length in both directions.
 Repeating this construction step by step produces the required local geodesic defined on all of $\RR$.
 
-So far we do not claim that $\gamma$ is has no self-intersections;
-at this point $\gamma$ might still close up, like a great circle on the sphere.
+At this point $\gamma$ might still close up, like a great circle on the sphere.
 
 \medskip
 
@@ -319,40 +345,46 @@ By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 Thus $M$ satisfies the hypotheses of Iversen's classification theorem stated in the introduction.
 
 \paragraph{Postscript.}
-The anonymous referee raised a natural and interesting question:
+The following question was raised by the referee.
 
 \smallskip
 
-\noindent\hskip2.5em\textit{Does 2-point homogeneity suffice?}
+\noindent\textsc{Question.}
+\textit{Does 2-point homogeneity suffice?}
 
 \medskip
 
-The answer is negative;
-below we indicate a construction of
-a weird 2-point-homogeneous geodesic space $W$ satisfying both the unique reflection axiom and the incidence axiom --- this is more than required.
-The example below is not a complete space, and we do not know complete ones;
-Tits' theorem \cite[IV.E.3.59]{tits} implies that such examples cannot be locally compact.
-Warning: the construction is written for friends of functional analysis, finishing details requires skills.
+The answer is negative.
+In fact there is an infinite-dimesional subspace $W$ of $L^4[0,1]$ that is 2-point-homogeneous and satisfies both the unique reflection axiom and the incidence axiom.
+Filling details in the following construction requires skills in functional --- take it as a warning.
 
-Suppose nonzero $h\in L^4[0,1]$.
-Let
-\[\bar h=h/\|h\|_{L^4}\quad\text{and}\quad \hat h(x)=\int_0^x|\bar h(t)|^4\cdot dt.\]
-Note that $\hat h$ maps $[0,1]$ monotonically onto $[0,1]$ and the map from $L^4[0,1]$ to it self defined by $\sigma_h\colon f\mapsto \bar h\cdot (f\circ \hat h)$ is distance-preserving.
-Furthermore, if $h$ is nonzero almost everywhere, then $\sigma_h$ is an isometry and $\sigma_h^{-1}(\bm{1})=\bar h$; here $\bm{1}$ denotes the constant function $x\mapsto 1$.
+Given a nonzero $h\in L^4[0,1]$, let
+\[\bar h\df h/\|h\|_{L^4}
+\qquad\text{and}\qquad
+\hat h(x)\df\int\limits_0^x|\bar h(t)|^4\cdot dt.\]
+Note that $\hat h$ maps $[0,1]$ monotonically onto $[0,1]$ and
+$\sigma_h\colon f\mapsto \bar h\cdot (f\circ \hat h)$ defines a distance-preserving
+the map from $L^4[0,1]$ to it self.
+Furthermore, if $h$ is nonzero almost everywhere, then $\sigma_h$ is an isometry and $\sigma_h(\bm{1})=\bar h$; here $\bm{1}$ denotes the constant function $x\mapsto 1$.
 The map $\tau_h\colon f\z\mapsto f+h$ is an isometry of $L^4[0,1]$ for any $h\in L^4[0,1]$.
 The same holds for $\iota\colon f\mapsto f\circ r$, where $r(x)=1-x$.
-Now choose $W$ to be the minimal linear subspace of $L^4[0,1]$ that includes the identity function $e\colon x\mapsto x$ and $\sigma_h(W)=W$ for any nonzero $h\in W$.
-There are two steps: (1) showing that $W$ exists, and (2) showing that $\iota$ is the unique isometry of $W$ fixing two constant functions.
 
-Evidently, the space $W$ is not complete.
+Denote by $e$ the identity function $e\colon x\mapsto x$ in $L^4[0,1]$.
+Let $W$ be the minimal linear subspace of $L^4[0,1]$ such that $e\in W$ and $\sigma_h(W)=W$ for any nonzero $h\in W$.
+One needs to show that $W$ exists, and that $\iota$ is the unique isometry of $W$ fixing two constant functions; the rest follows easily.
 
-\begin{thm}{Open question}
-Are there complete counterexamples?
-\end{thm}
+The space $W$ is not complete; its completion is the whole $L^4[0,1]$, which does not meet the unique reflection axiom.
+Tits' theorem \cite[IV.E.3.59]{tits} implies that such examples cannot be locally compact.
+
+\medskip
+
+\noindent\textsc{Open question.}
+\textit{Does 2-point homogeneity suffice if the space is complete?}
 
 
-
-\parit{We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.}
+\paragraph{Acknowledgments.}
+We want thank the anonymous referee for his/her valuable comments.
+We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.
 
 
 {\sloppy
