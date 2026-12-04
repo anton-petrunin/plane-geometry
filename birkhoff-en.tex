@@ -28,20 +28,15 @@ pdfauthor={\theauthors}
 We present a way to characterize the Euclidean and hyperbolic planes metrically, starting with geodesic segments and imposing conditions on isometries.
 \end{abstract}
 
-The image is probably familiar, but it worth looking at it again and appreciate its hidden symmetries.
+%The image is probably familiar, but it worth looking at it again and appreciate its hidden symmetries.
 
-\begin{figure}[h!]
-\centering
-\vskip-0mm
-\includegraphics[scale=0.25]{mppics/H2checkers_334}
-\caption{A tesselation of a hyperbolic plane into congruent triangles with angles $60\degree$, $60\degree$, and $45\degree$ in the conformal disc model.}
-\vskip-0mm
-\end{figure}
+%\begin{figure}[h!]\centering \vskip-0mm \includegraphics[scale=0.25]{mppics/H2checkers_334} \caption{A tesselation of a hyperbolic plane into congruent triangles with angles $60\degree$, $60\degree$, and $45\degree$ in the conformal disc model.} \vskip-0mm \end{figure}
 
-We will describe key properties of the Euclidean and hyperbolic planes that distinguish them from other metric spaces; so we are allowed to use only distances and symmetries.
-One condition is the side-side-side congruence condition, which says that two triangles with equal corresponding sides can be aligned by a symmetry.
+We will describe key properties of the Euclidean and hyperbolic planes that distinguish them from other metric spaces.
+This will be done using only distances and symmetries.
+One property is the side-side-side congruence condition; it says that two triangles with equal corresponding sides can be aligned by a symmetry.
 The other saying that there is only one nontrivial symmetry fixing a pair of distinct points.
-Finally, we add that any two points can be connected by a line segment.
+And we add that any two points can be connected by a segment.
 This gives an idea of this note, now we turn to a more formal language.
 
 \medskip
@@ -114,7 +109,7 @@ For more about $k$-point-homogeneity, you may check this question on MathOverflo
 In a Euclidean or hyperbolic plane, the only nonidentity isometry fixing two distinct points is reflection in the line containing them.
 Thus this condition can be regarded as the \emph{unique reflection axiom}.
 
-It is instructive to check that Euclidean space, the round sphere, and the real line are 3-point-homogeneous, but none of them satisfy the unique reflection axiom.
+It is instructive to check that Euclidean space, the round sphere, and the real line are geodesic and 3-point-homogeneous, but none of them satisfy the unique reflection axiom.
 In Euclidean space, infinitely many isometries fix any two distinct points;
 the same holds for a pair of antipodal points on the sphere (and only for them).
 On the real line, any isometry fixing two distinct points is the identity, and this also violates the unique reflection axiom.
@@ -130,9 +125,9 @@ Thus adding the following \emph{self-similarity axiom} produces a characterizati
 \medskip
 
 Both theorems belong to the branch of the foundations of geometry that considers axiomatizations built on metric spaces.
-Two-point homogeneous \textit{locally compact} spaces were classified by Jacques Tits~\cite{tits};
-earlier Herbert Busemann~\cite{busemann} solved an analogous question was for 3-point-homogeneity.
-Herbert Busemann did not assume local compactness, but he used a stronger version of homogeneity~\cite{busemann}.
+Two-point homogeneous \textit{locally compact} connected spaces were classified by Jacques Tits~\cite{tits};
+this question for 3-point homogeneous spaces was considered earlier by Herbert Busemann~\cite{busemann}.
+Garrett Birkhoff did not assume local compactness, but he used a stronger version of homogeneity~\cite{birkhoff1944}.
 We generalized his result in~\cite{lebedeva-petrunin};
 this paper prompted us to write the present note.
 
@@ -233,7 +228,7 @@ Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\t
 Indeed, by 2-point homogeneity we can align a short initial segment of a geodesic with one of the end segments of a local geodesic.
 By local uniqueness, they agree on the overlap, giving a locally geodesic extension.
 This way, we can extend a given local geodesic by a fixed length in both directions.
-Repeating this construction step by step produces the required local geodesic defined on all of $\RR$.
+Repeating this construction step by step produces the required local geodesic defined on $\RR$.
 
 At this point $\gamma$ might still close up, like a great circle on the sphere.
 
@@ -245,8 +240,9 @@ At this point $\gamma$ might still close up, like a great circle on the sphere.
 \medskip
 
 Indeed, suppose two local geodesic $\gamma,\gamma'\colon\mathbb R\to M$ agree on a nontrivial segments.
-Follow this segment to a branching point.
-Since small neighborhoods of $\gamma$ and $\gamma'$ are geodesics, we arrive at a contradiction with the absence of branching.
+Follow this segment to a branching point, say $y$.
+Since small neighborhoods of $y$ in $\gamma$ and $\gamma'$ are geodesics,
+we arrive at a contradiction with the absence of branching.
 
 Let $d$ be the diameter of $M$; we will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
@@ -275,14 +271,17 @@ By the triangle inequality, $d-\eps\le r\le d$.
 \vskip-0mm
 \end{wrapfigure}
 
-The points $x$ and $y$ are equidistant from $p$, so there is an isometry $\sigma$ fixing $p$ and swapping $x$ and~$y$.
+There is a nonidentity isometry, say $\tau$, fixing $p$ and $z$.
+It must fix the unique geodesic $[pz]$.
+By the observation $\tau$ also fixes every point on $\gamma$.
+
+Since the points $x$ and $y$ are equidistant from $p$, there is another isometry $\sigma$ fixing $p$ and swapping $x$ and~$y$.
 It reverses the unique geodesic $[xy]$ and hence fixes its midpoint, say $m$.%
 \footnote{You might notice that $m=\gamma((d+\eps+r)/2)$, but it will not be used.
 On the unit sphere $d=\pi$ and $r=\pi-\eps$, so $m=\gamma(\pi)$ is precisely the antipode of $p$.}
-By our assumptions, there is another nonidentity isometry, say $\tau$, fixing $p$ and $z$.
-It must fix the unique geodesic $[pz]$.
-By the observation $\tau$ fixes every point on $\gamma$.
-Now $\sigma$ and $\tau$ are distinct nonidentity isometries fixing $p$ and $m$ --- a contradiction.
+
+Since $m$ lies on $\gamma$, it also fixed by $\tau$.
+Thus $p$ and $m$ are fixed by two nonidentity isometries $\sigma$ and $\tau$ --- a contradiction.
 
 Thus $d=\infty$, and every segment of the local geodesic $\gamma$ is a geodesic;
 that is, $\gamma$ is a geodesic, a distance-preserving embedding of the whole real line into $M$;
