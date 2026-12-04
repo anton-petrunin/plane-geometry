@@ -31,12 +31,15 @@ We present a way to characterize the Euclidean metrically, starting with geodesi
 \section*{Introduction}
 
 Let us collect observations that distigush the Euclidean plane from the rest of metric spaces.
-As test spaces, we will consider
+On the way we will exclude all the following 8 test spaces:
 Euclidean space,
-the circle and the sphere with the anglular metrics
-and with the chord metrics,
 the real line $\RR$,
-and the unit interval $[0,1]$.
+the unit interval $[0,1]$,
+the circle and the sphere with the angular metrics
+and with the chord metrics,
+and the hyperbolic plane.
+
+
 
 \paragraph{Geodesics.}
 First of all Euclidean plane a geodesic space --- the definition follows.
@@ -47,7 +50,7 @@ so a line is a special case of a geodesic.
 A geodesic with endpoints $x$ and $y$ will be denoted by $[xy]$.
 If any two points in $M$ can be joined by a geodesic, then $M$ is called a \emph{geodesic space}.
 
-Most of our test spaces are geodesics, the two exceptions are the circle and the sphere with the chord metrics.
+Most of our test spaces are geodesics, we have to exclude only two: the circle and the sphere with the chord metrics; six spaces remains.
 
 \paragraph{Homogeneouty.}
 In the Euclidean plane we have side-side-side congruence criterion.
@@ -60,23 +63,32 @@ The points in a triple need not be distinct; in particular, 3-point homogeneity 
 
 This property holds in all test spaces except the unit inteval $[0,1]$;
 this space is not even 1-point homogeneous --- the endpoint cannot be moved to the midpoint by an isometry of $[0,1]$.
-A more interesting expample is described in the last section.
+A more interesting example is described in the last section.
+Thus we left with 5 spaces:
+Euclidean space,
+the real line $\RR$,
+the circle and the sphere with the angular metrics,
+and the hyperbolic plane.
 
 \paragraph{Uniquely reflective spaces.}
-In the Euclidean plane, the reflection in the line containing two distinct points is the only nonindenty isometry that fixes these points ponts.
-This property can be stated for a general metric space: a metric space $M$ is \emph{uniquely reflective} if for any two points there is unique nonindenty isometry that fixes them.
+In the Euclidean plane, the reflection in the line containing two distinct points is the only nonindenty isometry that fixes these points.
+This property can be stated for a general metric space: a metric space $M$ is \emph{uniquely reflective} if for any two distinct points there is unique nonindenty isometry that fixes them.
 
 All test spaces are not uniquely reflective with the exception for hyperbolic plane.
 In Euclidean space there infinitely many isometries that fix any two distinct points.
 The same holds for a pair of antipodal points on the sphere (and only for them).
 On the real line, any isometry fixing two distinct points is the identity, so it is also not uniquely reflective; the same holds for the interval $[0,1]$.
 
+Now we only the hyperbolic planes remains on the list.
+
 \paragraph{Self-similarity.}
 A metric space is called \emph{self-similar} if it is isometric to its to a copy of itself with all distances muliplied by any a positive number.
 
 Of cause Euclidean plane is self-similar.
+
 Among the test spaces this condition holds for Euclidean space and the real line and fails for the rest, including the hyperbolic plane.
 Rescaling hyperbolic plane changes its curvature, producing a nonisometric space.
+Thus self-similarity kills the last test space.
 
 
 \paragraph{One-point space.}
@@ -96,7 +108,7 @@ and geodesic.
 
 The theorem provides a short axiomatization of plane geometry and does it in purely metric terms.
 This is not at all first theorem of this type.
-Our proof reduces it to the the following theorem of Birger Iversen \cite[p.~ix]{iversen} which is at least as beuteful.
+The following theorem of Birger Iversen \cite[p.~ix]{iversen} which is at least as beautiful.
 
 This theorem uses term \emph{line}, which is an isometric copy to the real line~$\RR$ in a metric space.
 It also uses the notion of a \emph{connected component} of a set in~$M$.
@@ -118,9 +130,18 @@ components, and there exists an isometry $\sigma$ of $M$ which fixes the points 
 
 \end{thm}
 
+
 This theorem is deep.
 The proof occupies several pages in Iversen's book and relies on several other results.
 The axiomatization itself is beautifully short --- most other axiomatizations of plane geometry require several pages.
+
+Our proof reduces it to the Iversen's theorem.
+Iversen starts with lines.
+We have to construct the line for each pair of distinct points and show that its reflection interchanges the two sides.
+Self-similarity will be used only at the very end to rule out the hyperbolic plane.
+
+In the last section we show indicate a construction of space that showing that 2-point homogeneity is not sufficient.
+This answers the question raised by the referee.
 
 Both theorems belong to the branch of the foundations of geometry that considers axiomatizations built on metric spaces.
 Two-point homogeneous \textit{locally compact} connected spaces were classified by Jacques Tits~\cite{tits};
@@ -129,8 +150,6 @@ Garrett Birkhoff did not assume local compactness, but he used a stronger versio
 We generalized his result in~\cite{lebedeva-petrunin};
 this paper prompted us to write the present note.
 
-In the last section we show indicate a construction of space that showing that 2-point homogeneity is not sufficient.
-This answers the question raised by the referee.
 
 \section*{Proof}
 
@@ -247,6 +266,15 @@ we arrive at a contradiction with the absence of branching.
 Let $d$ be the diameter of $M$; we will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
 
+
+\begin{wrapfigure}{r}{40mm}
+\centering
+\vskip-6mm
+\includegraphics{mppics/pic-40}
+\caption{A local geodesic.}
+\vskip-0mm
+\end{wrapfigure}
+
 Note that $M$ contains a geodesic of any length less than $d$.
 By 2-point homogeneity and the absence of branching, these geodesics can be aligned with the local geodesic $\gamma$ constructed above.
 Thus
@@ -263,17 +291,12 @@ Choose a small $\eps>0$ and set
 z=\gamma(\eps).\]
 By the triangle inequality, $d-\eps\le r\le d$.
 
-\begin{wrapfigure}{r}{40mm}
-\centering
-\vskip-8mm
-\includegraphics{mppics/pic-40}
-\caption{A local geodesic.}
-\vskip-0mm
-\end{wrapfigure}
 
 There is a nonidentity isometry, say $\tau$, fixing $p$ and $z$.
 It must fix the unique geodesic $[pz]$.
 By the observation $\tau$ also fixes every point on $\gamma$.
+
+
 
 Since the points $x$ and $y$ are equidistant from $p$, there is another isometry $\sigma$ fixing $p$ and swapping $x$ and~$y$.
 It reverses the unique geodesic $[xy]$ and hence fixes its midpoint, say $m$.%
@@ -345,13 +368,15 @@ Thus $M$ satisfies the hypotheses of Iversen's classification theorem stated in 
 
 \section*{Two-point-homogeneouty}
 
+Let us start with an interesting example of 2-point homogeneous that is not 3-point homogeneous.
 Consider the projective plane $\RP^2$ --- the space of all lines in $\RR^3$ that contain the origin with angular metric.
-This space is 2-point homogeneous, but not 3-point homogeneous.
-Indeed, consider two triples of lines at angle $60\degree$ to each other one triple lies in a plane, and the other triple if formed by extensions of three edges of a regular tetrahedron sharing one vertex. These two triples are isometric, but this isometry cannot be extended to the whole projective plane.
+There are two very different triples of lines at angle $60\degree$ to each other one triple lies in a plane, and the other triple if formed by extensions of three edges of a regular tetrahedron sharing one vertex.
+These two triples are isometric, but this isometry cannot be extended to the whole projective plane.
+The projective plane is not uniquely reflective: two perpendicular lines are fixed by the half-turn about either one.
+
 For more about $k$-point-homogeneity, you may check this question on MathOverflow \cite{petrunin2022}.
 
-
-The following question was raised by the referee.
+Now let us come back the question of the referee.
 
 \smallskip
 
@@ -378,7 +403,7 @@ The same holds for $\iota\colon f\mapsto f\circ r$, where $r(x)=1-x$.
 
 Denote by $e$ the identity function $e\colon x\mapsto x$ in $L^4[0,1]$.
 Let $W$ be the minimal linear subspace of $L^4[0,1]$ such that $e\in W$ and $\sigma_h(W)=W$ for any nonzero $h\in W$.
-One needs to show that $W$ exists, and that $\iota$ is the unique isometry of $W$ fixing two constant functions; the rest follows easily.
+One needs to show that $W$ exists, and that $\iota$ is the unique nonidentity isometry of $W$ fixing two constant functions; the rest follows easily.
 
 The space $W$ is not complete; its completion is the whole $L^4[0,1]$, which is not uniquely reflective.
 Tits' theorem \cite[IV.E.3.59]{tits} implies that such examples cannot be locally compact.
