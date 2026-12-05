@@ -31,22 +31,22 @@ We present a way to characterize the Euclidean plane metrically, starting with g
 \section*{Introduction}
 
 Let us collect observations that distinguish the Euclidean plane $\EE^2$ from all other metric spaces.
-It will bring us to the formulation of our result.
+They will lead us to the statement of our theorem.
 
-On the way we will exclude the following 8 test spaces:
+Along the way we will rule out eight test spaces:
 Euclidean space $\EE^3$,
 the real line $\RR$,
 the unit interval $[0,1]$,
-the circle $\S^1$ and the sphere $\S^2$ with the angular metrics;
-the same sets equipped with the chord metric that will be denoted by $\check\S^1$ and $\check\S^2$,
-and the hyperbolic plane $\HH^2$.
+the circle $\S^1$ and the sphere $\S^2$ with their angular metrics,
+the same sets with their chordal metrics: $\check\S^1$ and $\check\S^2$,
+and finally the hyperbolic plane $\HH^2$.
 
 \paragraph{Geodesics.}
 The Euclidean plane is a geodesic space --- the definition follows.
 
 A \emph{geodesic} in a metric space $M$ is a distance-preserving map from a real interval to $M$.
 We also call its image a geodesic and write $[xy]$ for a geodesic with endpoints $x$ and $y$.
-If any two points in $M$ can be joined by a geodesic, then $M$ is \emph{geodesic space}.
+If any two points in $M$ can be joined by a geodesic, then $M$ is a \emph{geodesic space}.
 
 This property rules out $\check\S^1$ and $\check\S^2$ --- the circle and the sphere with their chordal metrics.
 A geodesic between two distinct points would have to contain the midpoint of their chord.
@@ -199,7 +199,6 @@ Note that $m_3=\iota(n_2)$ is also a midpoint of $p$ and $q$.
 Indeed,
 \[|p-m_3|\le |p-\bar x|+|\bar x-m_3|=\tfrac12\cdot|p-q|.\]
 Similarly, $|q-m_3|\le \tfrac12\cdot|p-q|$, and by the triangle inequality, we have equalities in both cases.
-
 We have $m_3\ne m_1$ since $n_2\ne n_1$. Also $m_3\ne m_2$, since
 \[|m_3-m_1|\le |x-y|<\eps_0=|m_1-m_2|.\]
 Thus $m_1$, $m_2$, and $m_3$ are distinct midpoints of $p$ and $q$ --- a contradiction.
@@ -313,6 +312,7 @@ The two geodesics branch, which is impossible.
 
 By the observation, two lines containing the same nontrivial segment coincide.
 This proves Iversen's incidence axiom.
+
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
 
@@ -345,11 +345,12 @@ Thus for each $r>r_0$, each half-line contains a point at distance $r$ from both
 By the two-distances argument these are the only two such points in $M$.
 For $r=r_0$ there is only the midpoint $m$, and $r<r_0$ is ruled out by the triangle inequality.
 
-
 Let
-\[V=\set{x\in M}{|x-v|<|x-w|}.\]
+\[V=\set{x\in M}{|x-v|<|x-w|},\qquad
+W=\set{x\in M}{|x-v|>|x-w|}.\]
+Note that $W=\sigma(V)$.
 If $x\in V$, then $[vx]\subset V$ by the triangle inequality.
-Thus $V$ and $\sigma(V)$ are connected disjoint open sets covering $M\setminus\ell$, so they are its two components, and $\sigma$ swaps them.
+Thus $V$ and $W$ are two connected components $M\setminus\ell$, and $\sigma$ swaps them.
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
@@ -361,10 +362,10 @@ If $M$ is also self-similar, only the Euclidean plane remains.
 
 \section*{Two-point homogeneity}
 
-We will show that 2-point homogeneity does not suffice in our theorem.
-Moreover, there is an infinite-dimensional subspace $W$ of $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
+Let us show that 2-point homogeneity does not suffice in our theorem.
+We will sketch construction of an infinite-dimensional subspace $W$ of the real space $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
 Like any normed space, $W$ is geodesic and self-similar.
-Strict convexity of the norm also gives the incidence axiom for $W$.
+Strict convexity of the norm also gives the incidence axiom for~$W$.
 The construction below is technical --- take it as a warning.
 
 The completion of $W$ turns out to be the whole of $L^4[0,1]$, which is not uniquely reflective.
@@ -401,7 +402,7 @@ By minimality, we get $\rho(W)=W$.
 The second nontrivial step is to show $\rho$ is the only nonidentity isometry of $W$ fixing $\bm{0}$ and $\bm{1}$.
 Here we use Lamperti's theorem~\cite[Theorem~3.1]{lamperti}
 and the fact that every essentially bounded element of $W$ has a continuous representative; again, the details are left to the reader.
-Together with 2-point-homogeneity and self-similarity this implies that $W$ is uniquely reflective.
+Together with 2-point homogeneity and self-similarity this implies that $W$ is uniquely reflective.
 
 \paragraph{Acknowledgments.}
 We thank the anonymous referee for the helpful comments and an interesting question.
