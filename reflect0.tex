@@ -233,36 +233,14 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 }
 
 \parbf{Lines.}
-Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, by 2-point homogeneity we can align a short initial segment of a geodesic with one of the end segments of a local geodesic.
-By local uniqueness, they agree on the overlap, giving a locally geodesic extension.
-This way, we can extend a given local geodesic by a fixed length in both directions.
-Repeating this construction step by step produces the required local geodesic defined on $\RR$.
+Any geodesic can be extended to a line.
+Indeed choose a geodesic $[xy]$.
+Since $M$ is self-similar, there is a 3-times-longer geodesic $[x'y']$.
+By by 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
+Repeating this construction produces the required line.
 
-At this point $\gamma$ might still close up, like a great circle on the sphere.
-
-\medskip
-
-\noindent\textsc{Observation.}
-\textit{Two local geodesics defined on $\RR$ that agree on a nontrivial interval agree everywhere.}
-
-\medskip
-
-Indeed, suppose two local geodesics $\gamma,\gamma'\colon\mathbb R\to M$ agree on a nontrivial segment but differ somewhere else.
-Follow this segment to a branching point, say $y$.
-Since small neighborhoods of $y$ in $\gamma$ and $\gamma'$ are geodesics,
-we arrive at a contradiction with the absence of branching.
-
-Since $M$ is self-similar and nontrivial, it has infinite diameter,
-and $M$ contains a geodesic of any length.
-By 2-point homogeneity and the absence of branching, these geodesics can be aligned with the local geodesic $\gamma$ constructed above.
-Thus
-\[|\gamma(t)-\gamma(s)|=|t-s|.\]
-for any $s$ and $t$.
-Thus $\gamma$ is a distance-preserving map from the whole real line into $M$, so its image is a line.
-
-By the observation, two lines containing the same nontrivial segment coincide.
-This proves Iversen's incidence axiom.
+Since geodesics cannon branch, a line is uniquely defined by its nontrivial subgeodesic.
+Since geodesics are unique, we get  Iversen's incidence axiom.
 
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
