@@ -89,6 +89,44 @@ label.urt (btex $\bar y$ etex,  z.y1);
 
 endfig;
 
+beginfig(21)
+save u,p;
+path p[];
+u:=figscale*.45cm;
+
+z.p=(-3,0)*u;
+z.q=z.p xscaled -1;
+z.m1=(0,2)*u;
+z.x1=(-1,1.4)*u;
+z.y1=z.x1 xscaled -1;
+z.n1=z.x1+z.y1-z.m1;
+
+z.m2=z.m1 yscaled -1;
+z.x2=z.x1 yscaled -1;
+z.y2=z.y1 yscaled -1;
+z.n2=z.n1 yscaled -1;
+
+p1=z.p..z.x1..z.m1..z.y1..z.q;
+p2=p1 yscaled -1;
+p11= subpath (1,3) of p2 shifted (z.x1-z.x2);
+
+
+draw p1;
+draw p2;
+draw p11;
+
+dOt z.p,z.q,z.x1,z.y1,z.m1,z.n1,z.m2;
+
+label.lft (btex $p$ etex,  z.p);
+label.rt (btex $q$ etex,  z.q);
+label.top (btex $m_1$ etex,  z.m1);
+label.bot (btex $m_2$ etex,  z.m2);
+label.bot (btex $m_3$ etex,  z.n1);
+label.ulft (btex $\bar p$ etex,  z.x1);
+label.urt (btex $\bar q$ etex,  z.y1);
+
+endfig;
+
 beginfig(30)
 save u,p;
 path p[];

@@ -2,7 +2,7 @@
 %%BoundingBox: -179 -99 160 95 
 %%HiResBoundingBox: -178.49138 -98.00185 159.44183 94.26584 
 %%Creator: MetaPost 2.02
-%%CreationDate: 2026.12.02:2237
+%%CreationDate: 2026.12.05:1954
 %%Pages: 1
 %%DocumentResources: procset mpost-minimal
 %%+ font JAPGAV-CMMI10 TJTAFR-CMR10

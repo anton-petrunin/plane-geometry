@@ -131,10 +131,10 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 The proof is involved; it occupies an appendix in Iversen's book, and it relies on several other results.
 Our result will be reduced to Iversen's theorem.
 We will construct lines and prove both axioms.
-In fact self-similarity is essential only rule out the hyperbolic plane, in the rest of proof we could avoid using it.
+In fact self-similarity is essential only to rule out the hyperbolic plane, in the rest of proof can be done without~it.
 
 
-In the last section we sketch a construction showing that 2-point homogeneity is not sufficient, answering the question raised by the referee.
+In the appendix we sketch a construction showing that 2-point homogeneity is not sufficient, answering the question raised by the referee.
 
 
 \section*{Proof}
@@ -168,9 +168,8 @@ We will show that any two points are joined by a unique geodesic.
 We say that $m$ is a \emph{midpoint} of $x$ and $y$ if
 \[|x-m|=|y-m|=\tfrac12\cdot|x-y|.\]
 If the midpoint is unique, then every geodesic $[xy]$ contains it.
-If midpoints are unique for all pairs of points at distance less than $\eps_0$, then repeated bisection gives uniqueness of geodesics shorter than $\eps_0$.
+If midpoints are unique for all pairs of points, then repeated bisection gives uniqueness of geodesics.
 Indeed, any two such geodesics with the same endpoints agree at all subdivision points, which are dense.
-
 Thus if midpoints are always unique, then there is nothing to prove.
 
 {
@@ -178,35 +177,34 @@ Thus if midpoints are always unique, then there is nothing to prove.
 \begin{wrapfigure}{r}{40mm}
 \centering
 \vskip-0mm
-\includegraphics{mppics/pic-20}
+\includegraphics{mppics/pic-21}
 \caption{Third midpoint.}
 \vskip5mm
 \end{wrapfigure}
 
 Suppose points $p$ and $q$ have two distinct midpoints $m_1$ and $m_2$.
 By the two-distances argument, these are their only midpoints.
-Note that $|m_1-m_2|\le |p-q|$. Set
-\[\eps_0\z=|m_1-m_2|.\]
+Note that $|m_1-m_2|\le |p-q|$.
 
-Let $0<|x-y|<\eps_0$.
-Choose points $\bar x\z\in [m_1p]$ and $\bar y\in [m_1q]$ at distance $\tfrac12\cdot|x-y|$ from $m_1$.
-Since $\bar x$ and $\bar y$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar x-\bar y|=|x-y|$.
+
+By self-similarity, we can find a pair of points $p'$ and $q'$ with two midpoints $m_1'$ and $m_2'$ such that
+$|p'-q'|<|m_1-m_2|$.
+Choose points $\bar p\z\in [m_1p]$ and $\bar p\in [m_1q]$ at distance $\tfrac12\cdot|p'-q'|$ from $m_1$.
+Since $\bar p$ and $\bar q$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar p-\bar q|=|p'-q'|$.
 
 }
 
-Suppose $x$ and $y$ have two midpoints, say $n_1$ and $n_2$.
 By 3-point homogeneity, there is an isometry
-$\iota$ sending $x\mapsto \bar x$, $y\mapsto \bar y$, and $n_1\mapsto m_1$.
-Note that $m_3=\iota(n_2)$ is also a midpoint of $p$ and $q$.
+$\iota$ sending $p'\mapsto \bar p$, $q'\mapsto \bar q$, and $m_1'\mapsto m_1$.
+Note that $m_3=\iota(m_2')$ is also a midpoint of $p$ and $q$.
 Indeed,
-\[|p-m_3|\le |p-\bar x|+|\bar x-m_3|=\tfrac12\cdot|p-q|.\]
+\[|p-m_3|\le |p-\bar p|+|\bar p-m_3|=\tfrac12\cdot|p-q|.\]
 Similarly, $|q-m_3|\le \tfrac12\cdot|p-q|$, and by the triangle inequality, we have equalities in both cases.
-We have $m_3\ne m_1$ since $n_2\ne n_1$. Also $m_3\ne m_2$, since
-\[|m_3-m_1|\le |x-y|<\eps_0=|m_1-m_2|.\]
-Thus $m_1$, $m_2$, and $m_3$ are distinct midpoints of $p$ and $q$ --- a contradiction.
 
-Thus of $|x-y|<\eps_0$, then geodesic $[xy]$ is unique.
-Since $M$ is self-similar, he same holds for any pair of points $x$ and $y$.
+Since $m'_2\ne m'_1$, we have $m_3\ne m_1$.
+Also $m_3\ne m_2$, since
+\[|m_3-m_1|\le |p'-q'|<|m_1-m_2|.\]
+Thus $m_1$, $m_2$, and $m_3$ are distinct midpoints of $p$ and $q$ --- a contradiction.
 
 \parbf{No branching.}
 We will show that \textit{geodesics in $M$ do not branch}.
@@ -237,10 +235,10 @@ Any geodesic can be extended to a line.
 Indeed choose a geodesic $[xy]$.
 Since $M$ is self-similar, there is a 3-times-longer geodesic $[x'y']$.
 By by 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
-Repeating this construction produces the required line.
+Repeating this construction produces longer and longer geodesics, and their union is a line.
 
 Since geodesics cannon branch, a line is uniquely defined by its nontrivial subgeodesic.
-Since geodesics are unique, we get  Iversen's incidence axiom.
+By uniqueness of geodesics, we get  Iversen's incidence axiom.
 
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
@@ -289,7 +287,7 @@ If $M$ is also self-similar, only the Euclidean plane remains.
 \qeds
 
 
-\section*{Two-point homogeneity}
+\section*{An optional appendix}
 
 Let us show that 2-point homogeneity does not suffice in our theorem.
 We will sketch construction of an infinite-dimensional subspace $W$ of the real space $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
@@ -314,7 +312,7 @@ The function $\hat{\bm{h}}$ maps $[0,1]$ monotonically onto itself.
 The map $\sigma_{\bm{h}}\colon \bm{f}\mapsto \bar{\bm{h}}\cdot(\bm{f}\circ\hat{\bm{h}})$ preserves distances in $L^4[0,1]$ and takes the constant function $\bm{1}$ to $\bar{\bm{h}}$.
 If $\bm{h}$ is nonzero almost everywhere, then $\sigma_{\bm{h}}$ is onto and hence is an isometry.
 Two other isometries of $L^4[0,1]$ will be useful: translation $\tau_{\bm{h}}\colon \bm{f}\mapsto \bm{f}+\bm{h}$ for any $\bm{h}\in L^4[0,1]$
-and $\rho\colon \bm{f}\mapsto \bm{f}\circ r$, where $r(x)=1-x$.
+and $\rho\colon \bm{f}\mapsto \bm{f}\circ r$, where $r(x)=1-x$ reverses the parametrization.
 
 Let $\bm{e}\in L^4[0,1]$ be the identity function $\bm{e}\colon x\mapsto x$.
 Let $W$ be the smallest linear subspace of $L^4[0,1]$ containing $\bm{e}$ and satisfying $\sigma_{\bm{h}}(W)=W$ for every nonzero $\bm{h}\in W$.
