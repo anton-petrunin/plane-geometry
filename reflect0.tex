@@ -19,7 +19,7 @@ pdfauthor={\theauthors}
 %\overfullrule=100mm
 \begin{document}
 
-\title{\thetitle:\\ (a stripped version)}
+\title{\thetitle:\\ (stripped-down version)}
 \author{\theauthors}
 \date{}
 \maketitle
@@ -234,7 +234,7 @@ Any geodesic can be extended to a line.
 Indeed choose a geodesic $[xy]$.
 Since $M$ is self-similar, there is a geodesic $[x'y']$ three times as long as $[xy]$.
 By 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
-Repeating this construction produces a nested equence of longer and longer geodesics, and their union is a line.
+Repeating this construction produces a nested sequence of longer and longer geodesics, and their union is a line.
 
 Since geodesics cannot branch, a line is uniquely defined by its nontrivial segment.
 By uniqueness of geodesics, we get Iversen's incidence axiom.
@@ -276,11 +276,11 @@ Let
 W=\set{x\in M}{|x-v|>|x-w|}.\]
 Note that $W=\sigma(V)$.
 If $x\in V$, then $[vx]\subset V$ by the triangle inequality.
-Thus $V$ and $W$ are two connected components of $M\setminus\ell$, and $\sigma$ swaps them.
+Thus $V$ and $W$ are the two connected components of $M\setminus\ell$, and $\sigma$ swaps them.
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
-By Iversen's theorem $M$ is isometric to the Euclidean plane or to a hyperbolic plane.
+By Iversen's theorem $M$ is isometric to the Euclidean plane or a rescaling of the hyperbolic plane.
 
 Since $M$ is self-similar, only the Euclidean plane remains.
 \qeds
@@ -295,22 +295,3 @@ We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translat
 \printbibliography[heading=bibintoc]\fussy}
 \end{document}
 
-
-\parbf{Lines.}
-Choose a geodesic $[x_0y_0]$;
-recall that it is uniquely deined by its endpoints $x_0$ and $y_0$.
-
-Since $M$ is self-similar, there is a geodesic three times as long as $[xy]$.
-By 2-point homogeneity, we can align its middle third of with $[x_0y_0]$.
-As a result we get three 3-times-longer geodesic $[x_1y_1]$ with middle third $[x_0y_0]$.
-
-Repeating this construction produces a nested seqeunce of geodesics
-\[[x_0y_0]\subset [x_1y_1]\subset \dots\]
-such that $[x_{n+1}y_{n+1}]$ with middle third $[x_ny_n]$ for each $n$.
-Note that the union of there geodesics is a line containing $x_0$ and $y_0$.
-
-Since geodesics cannot branch, a line is uniquely defined by its nontrivial segment.
-By uniqueness of geodesics, we get Iversen's incidence axiom.
-
-There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
-The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
