@@ -30,9 +30,7 @@ We present a way to characterize the Euclidean and hyperbolic planes metrically,
 
 \section*{Introduction}
 
-Let us collect observations that distinguish the Euclidean plane $\EE^2$
-and hyperbolic plane $\HH^2$
-from all other metric spaces.
+Let us collect observations that single out the Euclidean plane $\EE^2$ and hyperbolic plane $\HH^2$ up to scale.
 They will lead us to the statement of our theorem.
 We assume that the reader is not afraid of metric spaces and has some idea of non-Euclidean geometry.
 
@@ -65,8 +63,9 @@ Here $|p-q|$ denotes the distance between $p$ and $q$.
 The points in a triple may coincide, so 3-point homogeneity implies 2-point homogeneity and ordinary (1-point) homogeneity.
 
 This time only the unit interval drops out. No isometry of $[0,1]$ takes an endpoint to the midpoint.%
-\footnote{A more interesting example is the projective plane $\RP^2$, which is the quotient space of $\S^2$ by the reflection in its center. It is a geodesic and 2-point homogeneous, but not 3-point homogeneous.
-We omit the proof, but it is a good exercise.}
+\footnote{A more interesting example is the projective plane $\RP^2$, which is the quotient space of $\S^2$ with antipodal points identified.
+It is geodesic and 2-point-homogeneous, but not 3-point-homogeneous.
+To prove that is not 3-point-homogeneous, compare the directions of different triples of edges in  a regular tetrahedron.}
 (The circle and the sphere with their chordal metrics are also 3-point-homogeneous, but they were dropped already.)
 We are left with four spaces: $\EE^3$, $\RR$, $\S^1$, and $\S^2$.
 
@@ -100,7 +99,7 @@ The theorem provides a short axiomatization of plane geometry and does it in pur
 The idea of building geometry on metric spaces has a long history.
 Jacques Tits classified connected 2-point-homogeneous geodesic spaces under the assumption of \textit{local compactness}~\cite{tits}.
 Herbert Busemann had earlier studied 3-point homogeneity~\cite{busemann}.
-Garrett Birkhoff used a stronger form of homogeneity and without local compactness~\cite{birkhoff1944}.
+Garrett Birkhoff used a stronger form of homogeneity without assuming local compactness~\cite{birkhoff1944}.
 Our generalization of his result~\cite{lebedeva-petrunin} prompted us to write this note.
 
 The following theorem of Birger Iversen \cite[p.~ix]{iversen} is a close relative of ours.
@@ -128,7 +127,7 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 The proof of this theorem occupies an appendix in Iversen's book, and it relies on several other results.
 Our proof uses Iversen's theorem; we construct lines and prove both Iversen's axioms.
 
-In the last section we sketch a construction showing  that in our theorem 3-point homogeneity cannot be traded to 2-point homogeneity; this answers the question raised by the referee.
+In the last section we sketch a construction showing that in our theorem 3-point homogeneity cannot be weakened to 2-point homogeneity; this answers the question raised by the referee.
 
 \section*{Proof}
 
@@ -343,19 +342,19 @@ Let
 W=\set{x\in M}{|x-v|>|x-w|}.\]
 Note that $W=\sigma(V)$.
 If $x\in V$, then $[vx]\subset V$ by the triangle inequality.
-Thus $V$ and $W$ are two connected components $M\setminus\ell$, and $\sigma$ swaps them.
+Thus $V$ and $W$ are two connected components of $M\setminus\ell$, and $\sigma$ swaps them.
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
-By Iversen's theorem $M$ is isometric to the Euclidean plane or to a hyperbolic plane.
+By Iversen's theorem $M$ is isometric to the Euclidean plane or a rescaling of the hyperbolic plane.
 \qeds
 
 
 \section*{Two-point homogeneity}
 
 Let us show that 2-point homogeneity does not suffice in our theorem.
-We will sketch construction of an infinite-dimensional subspace $W$ of the real space $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
-Like any normed space, $W$ is geodesic and self-similar.
+We will sketch the construction of an infinite-dimensional subspace $W$ of the real space $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
+Like any normed space, $W$ is geodesic and self-similar ($\bm f\mapsto c\cdot \bm f$ multiplies all distances by $c>0$).
 Strict convexity of the norm also gives the incidence axiom for~$W$.
 The construction below is technical --- take it as a warning.
 

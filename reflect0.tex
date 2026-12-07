@@ -103,7 +103,7 @@ The theorem provides a short axiomatization of plane geometry and does it in pur
 The idea of building geometry on metric spaces has a long history.
 Jacques Tits classified connected 2-point-homogeneous geodesic spaces under the assumption of \textit{local compactness}~\cite{tits}.
 Herbert Busemann had earlier studied 3-point homogeneity~\cite{busemann}.
-Garrett Birkhoff used a stronger form of homogeneity and without local compactness~\cite{birkhoff1944}.
+Garrett Birkhoff used a stronger form of homogeneity without assuming local compactness~\cite{birkhoff1944}.
 Our generalization of his result~\cite{lebedeva-petrunin} prompted us to write this note.
 
 The following theorem of Birger Iversen \cite[p.~ix]{iversen} is a close relative of ours.
@@ -132,7 +132,7 @@ The proof is involved; it occupies an appendix in Iversen's book, and it relies 
 Our result will be reduced to Iversen's theorem.
 We will construct lines and prove both axioms.
 
-Self-similarity is essential only to rule out the hyperbolic plane, in the rest of proof can be done without~it.
+Without self-similarity one can still prove both axioms, but the proof is longer.
 
 
 
@@ -232,9 +232,9 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 \parbf{Lines.}
 Any geodesic can be extended to a line.
 Indeed choose a geodesic $[xy]$.
-Since $M$ is self-similar, there is a 3-times-longer geodesic $[x'y']$.
+Since $M$ is self-similar, there is a geodesic $[x'y']$ three times as long as $[xy]$.
 By 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
-Repeating this construction produces longer and longer geodesics, and their union is a line.
+Repeating this construction produces a nested equence of longer and longer geodesics, and their union is a line.
 
 Since geodesics cannot branch, a line is uniquely defined by its nontrivial segment.
 By uniqueness of geodesics, we get Iversen's incidence axiom.
@@ -276,13 +276,13 @@ Let
 W=\set{x\in M}{|x-v|>|x-w|}.\]
 Note that $W=\sigma(V)$.
 If $x\in V$, then $[vx]\subset V$ by the triangle inequality.
-Thus $V$ and $W$ are two connected components $M\setminus\ell$, and $\sigma$ swaps them.
+Thus $V$ and $W$ are two connected components of $M\setminus\ell$, and $\sigma$ swaps them.
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
 By Iversen's theorem $M$ is isometric to the Euclidean plane or to a hyperbolic plane.
 
-If $M$ is also self-similar, only the Euclidean plane remains.
+Since $M$ is self-similar, only the Euclidean plane remains.
 \qeds
 
 \paragraph{Acknowledgments.}
@@ -300,7 +300,7 @@ We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translat
 Choose a geodesic $[x_0y_0]$;
 recall that it is uniquely deined by its endpoints $x_0$ and $y_0$.
 
-Since $M$ is self-similar, there is a 3-times-longer geodesic.
+Since $M$ is self-similar, there is a geodesic three times as long as $[xy]$.
 By 2-point homogeneity, we can align its middle third of with $[x_0y_0]$.
 As a result we get three 3-times-longer geodesic $[x_1y_1]$ with middle third $[x_0y_0]$.
 
