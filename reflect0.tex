@@ -19,7 +19,7 @@ pdfauthor={\theauthors}
 %\overfullrule=100mm
 \begin{document}
 
-\title{\thetitle}
+\title{\thetitle:\\ (a stripped version)}
 \author{\theauthors}
 \date{}
 \maketitle
@@ -103,7 +103,7 @@ The theorem provides a short axiomatization of plane geometry and does it in pur
 The idea of building geometry on metric spaces has a long history.
 Jacques Tits classified connected 2-point-homogeneous geodesic spaces under the assumption of \textit{local compactness}~\cite{tits}.
 Herbert Busemann had earlier studied 3-point homogeneity~\cite{busemann}.
-Garrett Birkhoff used a stronger form of homogeneity and dispensed with local compactness~\cite{birkhoff1944}.
+Garrett Birkhoff used a stronger form of homogeneity and without local compactness~\cite{birkhoff1944}.
 Our generalization of his result~\cite{lebedeva-petrunin} prompted us to write this note.
 
 The following theorem of Birger Iversen \cite[p.~ix]{iversen} is a close relative of ours.
@@ -117,12 +117,12 @@ A nontrivial metric space $M$ is isometric to the Euclidean plane or to a hyperb
 
 \smallskip
 
-\noindent\textsc{incidence axiom.}
+\noindent\textsl{\textsc{incidence axiom.}}
 Any two distinct points of $M$ lie on a unique line.
 
 \smallskip
 
-\noindent\textsc{reflection axiom.}
+\noindent\textsl{\textsc{reflection axiom.}}
 The complement of each line in $M$ has two connected components,
 and there is an isometry of $M$ that fixes every point of the line and interchanges these components.
 
@@ -131,10 +131,9 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 The proof is involved; it occupies an appendix in Iversen's book, and it relies on several other results.
 Our result will be reduced to Iversen's theorem.
 We will construct lines and prove both axioms.
-In fact self-similarity is essential only to rule out the hyperbolic plane, in the rest of proof can be done without~it.
 
+Self-similarity is essential only to rule out the hyperbolic plane, in the rest of proof can be done without~it.
 
-In the appendix we sketch a construction showing that 2-point homogeneity is not sufficient, answering the question raised by the referee.
 
 
 \section*{Proof}
@@ -189,7 +188,7 @@ Note that $|m_1-m_2|\le |p-q|$.
 
 By self-similarity, we can find a pair of points $p'$ and $q'$ with two midpoints $m_1'$ and $m_2'$ such that
 $|p'-q'|<|m_1-m_2|$.
-Choose points $\bar p\z\in [m_1p]$ and $\bar p\in [m_1q]$ at distance $\tfrac12\cdot|p'-q'|$ from $m_1$.
+Choose points $\bar p\z\in [m_1p]$ and $\bar q\in [m_1q]$ at distance $\tfrac12\cdot|p'-q'|$ from $m_1$.
 Since $\bar p$ and $\bar q$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar p-\bar q|=|p'-q'|$.
 
 }
@@ -222,7 +221,7 @@ That is, if two geodesics $[xz]$ and $[xz']$ share a nontrivial initial segment 
 
 Suppose two geodesics $[xz]$ and $[xz']$ branch, and let $y$ be the branching point.
 That is, $[xy]$ is the maximal common geodesic starting at $x$.
-After shortening the geodesics we can assume that $|x-z|\z=|x-z'|$ and $z\ne z'$.
+We can assume that $|x-z|\z=|x-z'|$ and $z\ne z'$.
 
 By 3-point homogeneity, there is an isometry $\sigma$ fixing $x$ and $y$ and sending $z$ to~$z'$.
 But there is also a nonidentity isometry, say $\tau$, fixing $x$ and $z$; it must fix every point on the unique geodesic $[xz]$, including~$y$.
@@ -234,11 +233,11 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 Any geodesic can be extended to a line.
 Indeed choose a geodesic $[xy]$.
 Since $M$ is self-similar, there is a 3-times-longer geodesic $[x'y']$.
-By by 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
+By 2-point homogeneity, we can align the middle third of $[x'y']$ with $[xy]$.
 Repeating this construction produces longer and longer geodesics, and their union is a line.
 
-Since geodesics cannon branch, a line is uniquely defined by its nontrivial subgeodesic.
-By uniqueness of geodesics, we get  Iversen's incidence axiom.
+Since geodesics cannot branch, a line is uniquely defined by its nontrivial segment.
+By uniqueness of geodesics, we get Iversen's incidence axiom.
 
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
@@ -286,51 +285,6 @@ By Iversen's theorem $M$ is isometric to the Euclidean plane or to a hyperbolic 
 If $M$ is also self-similar, only the Euclidean plane remains.
 \qeds
 
-
-\section*{An optional appendix}
-
-Let us show that 2-point homogeneity does not suffice in our theorem.
-We will sketch construction of an infinite-dimensional subspace $W$ of the real space $L^4[0,1]$ that is 2-point-homogeneous and uniquely reflective.
-Like any normed space, $W$ is geodesic and self-similar.
-Strict convexity of the norm also gives the incidence axiom for~$W$.
-The construction below is technical --- take it as a warning.
-
-The completion of $W$ turns out to be the whole of $L^4[0,1]$, which is not uniquely reflective.
-Note that the classification of Tits~\cite[IV.E.3.59]{tits} rules out locally compact counterexamples.
-
-\medskip
-
-\noindent\textsc{Open question.}
-\textit{Does 2-point homogeneity suffice if the space is complete?}
-
-\paragraph{Construction of $\bm{W}$.}
-Given a nonzero $\bm{h}\in L^4[0,1]$, let
-\[\bar {\bm{h}}\df \bm{h}/\|\bm{h}\|_{L^4}
-\qquad\text{and}\qquad
-\hat {\bm{h}}(x)\df\int_0^x|\bar{\bm{h}}(t)|^4\cdot dt.\]
-The function $\hat{\bm{h}}$ maps $[0,1]$ monotonically onto itself.
-The map $\sigma_{\bm{h}}\colon \bm{f}\mapsto \bar{\bm{h}}\cdot(\bm{f}\circ\hat{\bm{h}})$ preserves distances in $L^4[0,1]$ and takes the constant function $\bm{1}$ to $\bar{\bm{h}}$.
-If $\bm{h}$ is nonzero almost everywhere, then $\sigma_{\bm{h}}$ is onto and hence is an isometry.
-Two other isometries of $L^4[0,1]$ will be useful: translation $\tau_{\bm{h}}\colon \bm{f}\mapsto \bm{f}+\bm{h}$ for any $\bm{h}\in L^4[0,1]$
-and $\rho\colon \bm{f}\mapsto \bm{f}\circ r$, where $r(x)=1-x$ reverses the parametrization.
-
-Let $\bm{e}\in L^4[0,1]$ be the identity function $\bm{e}\colon x\mapsto x$.
-Let $W$ be the smallest linear subspace of $L^4[0,1]$ containing $\bm{e}$ and satisfying $\sigma_{\bm{h}}(W)=W$ for every nonzero $\bm{h}\in W$.
-The existence of $W$ requires a proof, but we omit it.
-
-Since $\sigma_{\bm{e}}(\bm{1})=\bar {\bm{e}}$, we have $\bm{1}\in W$.
-Applying $\sigma_{\bm{h}}$ and its inverse for nonzero $\bm{h}\in W$ we get infinitely many linearly independent functions.
-In particular $W$ is infinite-dimensional.
-
-Applying $\sigma_{\bm{h}}$ and $\tau_{\bm{h}}$ for different $\bm{h}\in W$, one can see that $W$ is 2-point-homogeneous.
-Note that $\rho(\bm{e})=\bm{1}-\bm{e}$
-and $\rho\circ\sigma_{\bm{h}}=\sigma_{\rho(\bm{h})}\circ\rho$.
-By minimality, we get $\rho(W)=W$.
-The second nontrivial step is to show $\rho$ is the only nonidentity isometry of $W$ fixing $\bm{0}$ and $\bm{1}$.
-Here we use Lamperti's theorem~\cite[Theorem~3.1]{lamperti}
-and the fact that every essentially bounded element of $W$ has a continuous representative; again, the details are left to the reader.
-Together with 2-point homogeneity and self-similarity this implies that $W$ is uniquely reflective.
-
 \paragraph{Acknowledgments.}
 We thank the anonymous referee for the helpful comments and an interesting question.
 We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.
@@ -340,3 +294,23 @@ We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translat
 \def\emph{\textit}
 \printbibliography[heading=bibintoc]\fussy}
 \end{document}
+
+
+\parbf{Lines.}
+Choose a geodesic $[x_0y_0]$;
+recall that it is uniquely deined by its endpoints $x_0$ and $y_0$.
+
+Since $M$ is self-similar, there is a 3-times-longer geodesic.
+By 2-point homogeneity, we can align its middle third of with $[x_0y_0]$.
+As a result we get three 3-times-longer geodesic $[x_1y_1]$ with middle third $[x_0y_0]$.
+
+Repeating this construction produces a nested seqeunce of geodesics
+\[[x_0y_0]\subset [x_1y_1]\subset \dots\]
+such that $[x_{n+1}y_{n+1}]$ with middle third $[x_ny_n]$ for each $n$.
+Note that the union of there geodesics is a line containing $x_0$ and $y_0$.
+
+Since geodesics cannot branch, a line is uniquely defined by its nontrivial segment.
+By uniqueness of geodesics, we get Iversen's incidence axiom.
+
+There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
+The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
