@@ -2,7 +2,7 @@
 %%BoundingBox: -58 -49 58 49 
 %%HiResBoundingBox: -57.39589 -48.10818 57.39589 48.10818 
 %%Creator: MetaPost 2.02
-%%CreationDate: 2026.12.05:1954
+%%CreationDate: 2026.12.09:0033
 %%Pages: 1
 %%DocumentResources: procset mpost-minimal
 %%+ font KYOOWU-CMMI10 MBMMBT-CMR10
