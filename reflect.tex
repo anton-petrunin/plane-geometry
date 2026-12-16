@@ -39,19 +39,23 @@ They will lead us to the statement of our theorem.
 \centering
 \vskip-0mm
 \includegraphics[scale=.1]{mppics/H2checkers_334}
-\caption{Confrmal disc model of $\HH^2$.}
-\label{pic:model}
+\caption{Poincaré disc model of $\HH^2$.}
+\label{H2checkers_334}
 \vskip-0mm
 \end{wrapfigure}
 
-We assume that the reader is not afraid of metric spaces and has some idea of non-Euclidean geometry.
-Fig. \ref{pic:model} should be familiar --- it shows tesselation of the hyperbolic plane by congruent isoseles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
-One may think that $\HH^2$ is an open Eucliean disc with metric defined as shorteest time to travel from one point to another, obeing speed limit $c\cdot (R^2-|o-x|^2)$ at every point $x$;
+We assume that the reader is not afraid of metric spaces.
+Some familiarity with the Fig. \ref{H2checkers_334} should also help.
+It shows tesselation of the hyperbolic plane by congruent isoseles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
+One may think that $\HH^2$ is an open disc in the Eucliean plane with metric defined by travel time with speed limit $c\cdot (R^2-|o-x|^2)$ at every point $x$;
 here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $-\tfrac1{2\cdot c}$).
 The shortest paths in this metric become arcs  of circles perpendicular to the the boundary of the disc, and the role of reflections is played by inversions in the these circles.
 
+Thes desribed metric is due to Bernhard Riemann, the model to Eugenio Beltrami, and it is named after Henri Poincaré.
+
 }
 
+\paragraph{Test spaces.}
 Along the way we will rule out seven test spaces:
 Euclidean space $\EE^3$,
 the real line $\RR$,
@@ -83,7 +87,9 @@ The points in a triple may coincide, so 3-point homogeneity implies 2-point homo
 This time only the unit interval drops out. No isometry of $[0,1]$ takes an endpoint to the midpoint.%
 \footnote{A more interesting example is the projective plane $\RP^2$, which is the quotient space of $\S^2$ with antipodal points identified.
 It is geodesic and 2-point-homogeneous, but not 3-point-homogeneous.
-For the last claim, compare triples of edge directions in a regular tetrahedron.}
+For the last claim, compare triples of edge directions in a regular tetrahedron:
+a triple of edges of a face and a triple of edges at a vertex.
+In both triples all pairwise distances are $\tfrac\pi3$, but only the first triple admits a common perpendicular direction; it corresponds to a point of $\RP^2$ at the distance $\tfrac\pi2$ from each point in the triple.}
 (The circle and the sphere with their chordal metrics are also 3-point-homogeneous, but they were dropped already.)
 We are left with four spaces: $\EE^3$, $\RR$, $\S^1$, and $\S^2$.
 
@@ -103,7 +109,7 @@ No test spaces remain.
 Note that the one-point space passes all these tests.
 We therefore require our space to be \emph{nontrivial}, meaning that it contains at least two points.
 
-Now we are ready to state the main result; note that its only-if part is proved already.
+Now we are ready to state the main result; its only-if part summarizes the discussion above.
 
 \begin{thm}{Theorem}\label{thm:main}
 A metric space is isometric to the Euclidean or hyperbolic plane (up to rescaling) if and only if it is
@@ -145,13 +151,14 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 The proof of this theorem occupies an appendix in Iversen's book, and it relies on several other results.
 Our proof uses Iversen's theorem; we construct lines and prove both Iversen's axioms.
 
-In the last section we sketch a construction showing that in our theorem 3-point homogeneity cannot be weakened to 2-point homogeneity; this answers the question raised by the referee.
-
-\paragraph{Remark on two-point homogeneity.}
-Three-point homogeneity cannot be replaced by two-point homogeneity: there is an infinite-dimensional subspace of $L^4[0, 1]$ that is geodesic, two-point homogeneous and uniquely reflective, but not isometric to a plane.
-Its completion is not uniquely reflective, and the classification of Tits rules out locally compact examples.
-We do not know whether two-point homogeneity suffices for complete spaces.
+\paragraph{Remark on 2-point homogeneity.}
+There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point homogeneous and uniquely reflective, but not isometric to a plane.
+Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
 (A bit more is written in the arXiv version of this note.)
+
+The completion of $W$ is not uniquely reflective.
+The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
+We do not know whether two-point homogeneity suffices for complete spaces.
 
 \section*{Proof}
 
@@ -163,13 +170,14 @@ We do not know whether two-point homogeneity suffices for complete spaces.
 \includegraphics{mppics/pic-10}
 \caption{Two possible positions of a point.}
 \vskip-0mm
+\label{pic-10}
 \end{wrapfigure}
 
 Assume that a metric space $M$ satisfies the assumptions of our theorem.
 
 \parbf{Two distances.}
 Let $p,q\in M$ be two distinct points.
-The distances $r=|p-x|$ and $s=|q-x|$ leave at most two possibilities for $x$.
+The distances $r=|p-x|$ and $s=|q-x|$ leave at most two possibilities for $x$ (Fig.~\ref{pic-10}).
 
 Indeed, there is a unique nonidentity isometry, say~$\sigma$, fixing $p$ and~$q$.
 If $|p-y|=r$ and $|q-y|=s$, then 3-point homogeneity gives an isometry fixing $p$ and $q$ and sending $x$ to $y$.
@@ -193,6 +201,7 @@ Indeed, any two such geodesics with the same endpoints agree at all subdivision 
 \vskip-0mm
 \includegraphics{mppics/pic-20}
 \caption{Third midpoint.}
+\label{pic-20}
 \vskip5mm
 \end{wrapfigure}
 
@@ -203,7 +212,7 @@ Note that $|m_1-m_2|\le |p-q|$. Set
 \[\eps_0\z=|m_1-m_2|.\]
 
 Let $0<|x-y|<\eps_0$.
-Choose points $\bar x\z\in [m_1p]$ and $\bar y\in [m_1q]$ at distance $\tfrac12\cdot|x-y|$ from $m_1$.
+Choose points $\bar x\z\in [m_1p]$ and $\bar y\in [m_1q]$ at distance $\tfrac12\cdot|x-y|$ from $m_1$ (Fig.~\ref{pic-20}).
 Since $\bar x$ and $\bar y$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar x-\bar y|=|x-y|$.
 
 }
@@ -231,11 +240,13 @@ That is, if two geodesics $[xz]$ and $[xz']$ share a nontrivial initial segment 
 \includegraphics{mppics/pic-30}
 \vskip-0mm
 \caption{Branching.}
+\label{pic-30}
 \end{wrapfigure}
 
 Suppose two geodesics $[xz]$ and $[xz']$ branch, and let $y$ be the branching point.
 That is, $[xy]$ is the maximal common geodesic starting at $x$.
-After shortening the geodesics we can assume that $|x-z|\z=|x-z'|\z<\eps_0$ and $z\ne z'$.
+Shorten $[xy]$, $[yz]$, and $[yz']$ making them shorter than $\tfrac{\eps_0}2$ and keeping $y$ fixed (Fig.~\ref{pic-30}).
+Note that $z\ne z'$ since otherwise local uniqueness would imply that the two geodesics agree beyond $y$.
 
 By 3-point homogeneity, there is an isometry $\sigma$ fixing $x$ and $y$ and sending $z$ to~$z'$.
 But there is also a nonidentity isometry, say $\tau$, fixing $x$ and $z$; it must fix every point on the unique geodesic $[xz]$, including~$y$.
@@ -243,12 +254,13 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 
 }
 
+
 \parbf{Lines.}
 Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, by 2-point homogeneity we can align a short initial segment of a geodesic with one of the end segments of a local geodesic.
-By local uniqueness, they agree on the overlap, giving a locally geodesic extension.
-This way, we can extend a given local geodesic by a fixed length in both directions.
-Repeating this construction step by step produces the required local geodesic defined on $\RR$.
+Indeed, choose a geodesic segment shorter than $\eps_0$.
+By 2-point homogeneity and local uniqueness, there is an isometry that maps its first half onto its second half in the same direction.
+Successive iterates of this isometry extend the curve by half the length of the segment at each step,
+and we can do the same at the other end.
 
 At this point $\gamma$ might still close up, like a great circle on the sphere.
 
@@ -268,12 +280,13 @@ Let $d$ be the diameter of $M$. We will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
 
 
-\begin{wrapfigure}{r}{40mm}
+\begin{wrapfigure}[8]{r}{40mm}
 \centering
-\vskip-6mm
+\vskip-8mm
 \includegraphics{mppics/pic-40}
 \caption{A local geodesic.}
 \vskip-0mm
+\label{pic-40}
 \end{wrapfigure}
 
 Note that $M$ contains a geodesic of any length less than $d$.
@@ -283,7 +296,7 @@ Thus
 \eqlbl{eq:|t-s|}\]
 
 Suppose $d<\infty$. By continuity, \ref{eq:|t-s|} also holds when $|t-s|=d$.
-Choose a small $\eps>0$ and set
+Choose a small $\eps>0$ (say $\eps<\tfrac12\cdot\min\{d,\eps_0\}$ will do) and consider the following points  (Fig.~\ref{pic-40}):
 \[p=\gamma(0),
 \quad x=\gamma(d+\eps),
 \quad r=|p-x|,
@@ -305,7 +318,7 @@ It reverses the unique geodesic $[xy]$ and hence fixes its midpoint, say $m$.%
 On the unit sphere $d=\pi$ and $r=\pi-\eps$, so $m=\gamma(\pi)$ is precisely the antipode of $p$.}
 
 Since $m$ lies on $\gamma$, it is also fixed by $\tau$.
-Since $\eps$ is small, $p\ne m$.
+Since $\eps$ is small, $p\ne m$; indeed, $|p-m|\geqslant r-\eps\ge d-2\cdot\eps>0$.
 Thus $p$ and $m$ are fixed by two nonidentity isometries $\sigma$ and $\tau$.
 They are distinct since $\tau$ fixes $x$ and $\sigma$ moves it --- a contradiction.
 
@@ -318,6 +331,7 @@ Our local geodesic $\gamma$ is a distance-preserving map from the whole real lin
 \includegraphics{mppics/pic-50}
 \caption{Two geodesics from $x$ to $y$.}
 \vskip-0mm
+\label{pic-50}
 \end{wrapfigure}
 
 Let us check that the geodesic between a pair of points is unique.
@@ -338,6 +352,7 @@ The assumptions of the theorem also imply that a reflection is an involution, me
 \includegraphics{mppics/pic-120}
 \caption{Equidistant line.}
 \vskip-0mm
+\label{pic-120}
 \end{wrapfigure}
 
 \parbf{Half-planes.}
