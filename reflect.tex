@@ -49,7 +49,7 @@ Some familiarity with the Fig. \ref{H2checkers_334} should also help.
 It shows tesselation of the hyperbolic plane by congruent isoseles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
 One may think that $\HH^2$ is an open disc in the Eucliean plane with metric defined by travel time with speed limit $c\cdot (R^2-|o-x|^2)$ at every point $x$;
 here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $-\tfrac1{2\cdot c}$).
-The shortest paths in this metric become arcs  of circles perpendicular to the the boundary of the disc, and the role of reflections is played by inversions in the these circles.
+The shortest paths in this metric are arcs of circles perpendicular to the the boundary of the disc and segments of its diameters; the role of reflections is played by inversions in the these circles and Euclidan reflection in exteded diamteres.
 
 Thes desribed metric is due to Bernhard Riemann, the model to Eugenio Beltrami, and it is named after Henri Poincaré.
 
@@ -154,7 +154,7 @@ Our proof uses Iversen's theorem; we construct lines and prove both Iversen's ax
 \paragraph{Remark on 2-point homogeneity.}
 There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point homogeneous and uniquely reflective, but not isometric to a plane.
 Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
-(A bit more is written in the arXiv version of this note.)
+We omit the proof; a bit more is written in the arXiv version of this note.
 
 The completion of $W$ is not uniquely reflective.
 The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
@@ -245,7 +245,8 @@ That is, if two geodesics $[xz]$ and $[xz']$ share a nontrivial initial segment 
 
 Suppose two geodesics $[xz]$ and $[xz']$ branch, and let $y$ be the branching point.
 That is, $[xy]$ is the maximal common geodesic starting at $x$.
-Shorten $[xy]$, $[yz]$, and $[yz']$ making them shorter than $\tfrac{\eps_0}2$ and keeping $y$ fixed (Fig.~\ref{pic-30}).
+We can slide $x$, $z$, and $z'$ along the geodesics closer to $y$.
+After this we can assume that $|x-z|\z=|x-z'|\z<\eps_0$.
 Note that $z\ne z'$ since otherwise local uniqueness would imply that the two geodesics agree beyond $y$.
 
 By 3-point homogeneity, there is an isometry $\sigma$ fixing $x$ and $y$ and sending $z$ to~$z'$.
@@ -257,7 +258,7 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 
 \parbf{Lines.}
 Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, choose a geodesic segment shorter than $\eps_0$.
+Indeed, choose a terminal geodesic segment shorter than $\eps_0$.
 By 2-point homogeneity and local uniqueness, there is an isometry that maps its first half onto its second half in the same direction.
 Successive iterates of this isometry extend the curve by half the length of the segment at each step,
 and we can do the same at the other end.
@@ -295,7 +296,8 @@ Thus
 \[|\gamma(t)-\gamma(s)|=|t-s|\quad\text{if}\quad |t-s|<d.
 \eqlbl{eq:|t-s|}\]
 
-Suppose $d<\infty$. By continuity, \ref{eq:|t-s|} also holds when $|t-s|=d$.
+Suppose $d<\infty$.
+By continuity, \ref{eq:|t-s|} also holds when $|t-s|=d$.
 Choose a small $\eps>0$ (say $\eps<\tfrac12\cdot\min\{d,\eps_0\}$ will do) and consider the following points  (Fig.~\ref{pic-40}):
 \[p=\gamma(0),
 \quad x=\gamma(d+\eps),
@@ -304,7 +306,8 @@ Choose a small $\eps>0$ (say $\eps<\tfrac12\cdot\min\{d,\eps_0\}$ will do) and c
 \quad\text{and}\quad
 z=\gamma(\eps).\]
 By the triangle inequality, $d-\eps\le r\le d$.
-
+Therefore \ref{eq:|t-s|} gives
+\[0<|x-y|=d+\eps-r\le 2\cdot\eps<\eps_0.\]
 
 There is a nonidentity isometry, say $\tau$, fixing $p$ and $z$.
 It fixes the unique geodesic $[pz]$ pointwise.
@@ -336,7 +339,7 @@ Our local geodesic $\gamma$ is a distance-preserving map from the whole real lin
 
 Let us check that the geodesic between a pair of points is unique.
 Suppose there are two geodesics from $x$ to $y$.
-Extend one of them beyond $y$ to a point $z$.
+Extend one of them beyond $y$ to a point $z$ (Fig.~\ref{pic-50}).
 The other geodesic, together with  $[yz]$, forms a geodesic from $x$ to $z$.
 The two geodesics branch, which is impossible.
 
@@ -346,24 +349,24 @@ This proves Iversen's incidence axiom.
 There is also a unique nonidentity isometry fixing every point on a given line; we can now call it the \emph{reflection} in that line.
 The assumptions of the theorem also imply that a reflection is an involution, meaning that it is its own inverse.
 
-\begin{wrapfigure}{r}{40mm}
+\parbf{Half-planes.}
+The first part of the following argument was already used by Benjamin Kagan~\cite[Satz~30]{kagan1902}.
+
+\begin{wrapfigure}[9]{r}{40mm}
 \centering
-\vskip-4mm
+\vskip-0mm
 \includegraphics{mppics/pic-120}
 \caption{Equidistant line.}
 \vskip-0mm
 \label{pic-120}
 \end{wrapfigure}
 
-\parbf{Half-planes.}
-The first part of the following argument was already used by Benjamin Kagan~\cite[Satz~30]{kagan1902}.
-
 We can choose two geodesics $[pv]$ and $[pw]$ of equal length on distinct lines.
 Indeed, since $M$ is nontrivial, it contains a line.
 The reflection in this line moves some point $w$, which must lie off the line.
 Now choose $p$ on the line and take $v$ on it so that $|p-v|=|p-w|$.
 
-Let $m$ be the midpoint of $[vw]$.
+Let $m$ be the midpoint of $[vw]$ (Fig.~\ref{pic-120}).
 Since $[pv]$ and $[pw]$ lie on distinct lines, $m\ne p$.
 By 3-point homogeneity, there is an isometry $\sigma$ fixing $p$ and swapping $v$ and~$w$.
 It fixes $m$ and hence fixes the line $pm$ pointwise; denote this line by $\ell$.
@@ -390,7 +393,10 @@ By Iversen's theorem $M$ is isometric to the Euclidean plane or a rescaling of t
 
 \paragraph{Acknowledgments.}
 We thank the anonymous referee for the helpful comments and an interesting question.
+The first author acknowledges support from St. Petersburg State University (project no. 161726127). %???fix
+The second author thanks OpenAI for free access to its models under the ChatGPT for Academic Researchers program.
 We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.
+
 
 
 {\sloppy
