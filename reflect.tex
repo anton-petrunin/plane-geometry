@@ -47,8 +47,8 @@ They will lead us to the statement of our theorem.
 \end{wrapfigure}
 
 We assume that the reader is not afraid of metric spaces.
-Familiarity with the Fig. \ref{H2checkers_334} should also help.
-It shows tesselation of the hyperbolic plane by congruent isoseles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
+It also helps if Fig.~\ref{H2checkers_334} looks familiar.
+It shows a tesselation of the hyperbolic plane by congruent isosceles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
 Think of $\HH^2$ as an open disc in the Euclidean plane with distance measured by travel time and a speed limit of $c\cdot(R^2-|o-x|^2)$ at each point~$x$.
 Here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $k=-4\cdot c^2\cdot R^2$).
 The shortest paths are segments of diameters or arcs of circles orthogonal to the boundary of the disc.
@@ -66,7 +66,7 @@ the circle $\S^1$ and the sphere $\S^2$ with their angular metrics,
 and the same sets with their chordal metrics: $\check\S^1$ and $\check\S^2$.
 
 \paragraph{Geodesics.}
-Both planes $\EE^2$ and $\HH^2$ are geodesic spaces, which we are about to define.
+Both $\EE^2$ and $\HH^2$ are geodesic spaces in the following sense.
 
 A \emph{geodesic} in a metric space $M$ is a distance-preserving map from a real interval to $M$.
 We also call its image a geodesic and write $[xy]$ for a geodesic with endpoints $x$ and $y$.
@@ -249,12 +249,11 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 
 \parbf{Lines.}
 Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, choose a subsegment of our geodeic shorter than $\eps_0$.
+Indeed, choose a subsegment of our geodesic shorter than $\eps_0$.
 By 2-point homogeneity and local uniqueness, there is an isometry that maps its first half onto its second half in the same direction.
-Iterating this isometry in both directions gives a local geodesic on $\RR$.
+Iterating this isometry in both directions extends a local geodesic to $\RR$.
 Since geodesics do not branch, we recover the original geodesic on its entire domain.
-
-At this point $\gamma$ might still close up, like a great circle on the sphere.
+We have just used a special case of the following.
 
 \medskip
 
@@ -267,6 +266,8 @@ Indeed, suppose two local geodesics $\gamma,\gamma'\colon\mathbb R\to M$ agree o
 Follow this segment to a branching point, say $y$.
 Since small neighborhoods of $y$ in $\gamma$ and $\gamma'$ are geodesics,
 we arrive at a contradiction with the absence of branching.
+
+At this point a local geodesic might still close up, like a great circle on the sphere.
 
 Let $d$ be the diameter of $M$. We will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
@@ -386,7 +387,7 @@ By Iversen's theorem, $M$ is isometric to the Euclidean plane or a rescaling of 
 \paragraph{Remark on 2-point homogeneity.}
 There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point-homogeneous, and uniquely reflective, but not isometric to a plane.
 Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
-We sketch the construction in the arXiv version of this note.
+We omit the proof; it is sketched in the arXiv version of this note.
 
 The completion of $W$ is not uniquely reflective.
 The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
