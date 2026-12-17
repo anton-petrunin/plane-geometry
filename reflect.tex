@@ -25,7 +25,11 @@ pdfauthor={\theauthors}
 \maketitle
 
 \begin{abstract}
-We present a way to characterize the Euclidean and hyperbolic planes metrically, starting with geodesic segments and imposing conditions on isometries.
+Two distinct points in the plane determine a line.
+They also determine a reflection fixing them both.
+Can we take the second statement as an axiom and prove the first?
+We use this idea to characterize the Euclidean and hyperbolic planes.
+%We present a way to characterize the Euclidean and hyperbolic planes metrically, starting with geodesic segments and imposing conditions on isometries.
 \end{abstract}
 
 \section*{Introduction}
@@ -35,9 +39,9 @@ They will lead us to the statement of our theorem.
 
 {
 
-\begin{wrapfigure}{r}{40mm}
+\begin{wrapfigure}[13]{r}{40mm}
 \centering
-\vskip-0mm
+\vskip-2mm
 \includegraphics[scale=.1]{mppics/H2checkers_334}
 \caption{Poincaré disc model of $\HH^2$.}
 \label{H2checkers_334}
@@ -50,7 +54,6 @@ It shows tesselation of the hyperbolic plane by congruent isoseles triangles wit
 One may think that $\HH^2$ is an open disc in the Eucliean plane with metric defined by travel time with speed limit $c\cdot (R^2-|o-x|^2)$ at every point $x$;
 here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $k=-4\cdot c^2\cdot R^2$).
 The shortest paths in this metric are arcs of circles perpendicular to the the boundary of the disc and segments of its diameters; the role of reflections is played by inversions in the these circles and Euclidan reflection in exteded diamteres.
-
 Thes desribed metric is due to Bernhard Riemann, the model to Eugenio Beltrami, and it is named after Henri Poincaré.
 
 }
@@ -151,15 +154,6 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 The proof of this theorem occupies an appendix in Iversen's book, and it relies on several other results.
 Our proof uses Iversen's theorem; we construct lines and prove both Iversen's axioms.
 
-\paragraph{Remark on 2-point homogeneity.}
-There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point homogeneous and uniquely reflective, but not isometric to a plane.
-Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
-We omit the proof; a bit more is written in the arXiv version of this note.
-
-The completion of $W$ is not uniquely reflective.
-The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
-We do not know whether two-point homogeneity suffices for complete spaces.
-
 \section*{Proof}
 
 {
@@ -194,11 +188,10 @@ If the midpoint is unique, then every geodesic $[xy]$ contains it.
 If midpoints are unique for all pairs of points at distance less than $\eps_0$, then repeated bisection gives uniqueness of geodesics shorter than $\eps_0$.
 Indeed, any two such geodesics with the same endpoints agree at all subdivision points, which are dense.
 
-{
 
-\begin{wrapfigure}{r}{40mm}
+\begin{wrapfigure}[10]{r}{40mm}
 \centering
-\vskip-0mm
+\vskip-4mm
 \includegraphics{mppics/pic-20}
 \caption{Third midpoint.}
 \label{pic-20}
@@ -214,8 +207,6 @@ Note that $|m_1-m_2|\le |p-q|$. Set
 Let $0<|x-y|<\eps_0$.
 Choose points $\bar x\z\in [m_1p]$ and $\bar y\in [m_1q]$ at distance $\tfrac12\cdot|x-y|$ from $m_1$ (Fig.~\ref{pic-20}).
 Since $\bar x$ and $\bar y$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar x-\bar y|=|x-y|$.
-
-}
 
 Suppose $x$ and $y$ have two midpoints, say $n_1$ and $n_2$.
 By 3-point homogeneity, there is an isometry
@@ -236,7 +227,7 @@ That is, if two geodesics $[xz]$ and $[xz']$ share a nontrivial initial segment 
 
 \begin{wrapfigure}{r}{40mm}
 \centering
-\vskip-0mm
+\vskip-5mm
 \includegraphics{mppics/pic-30}
 \vskip-0mm
 \caption{Branching.}
@@ -281,15 +272,6 @@ Let $d$ be the diameter of $M$. We will show that $d=\infty$.
 The following argument is borrowed from Garrett Birkhoff~\cite{birkhoff1944}.
 
 
-\begin{wrapfigure}[8]{r}{40mm}
-\centering
-\vskip-8mm
-\includegraphics{mppics/pic-40}
-\caption{A local geodesic.}
-\vskip-0mm
-\label{pic-40}
-\end{wrapfigure}
-
 Note that $M$ contains a geodesic of any length less than $d$.
 By 2-point homogeneity and the absence of branching, these geodesics can be aligned with the local geodesic $\gamma$ constructed above.
 Thus
@@ -308,6 +290,15 @@ z=\gamma(\eps).\]
 By the triangle inequality, $d-\eps\le r\le d$.
 Therefore \ref{eq:|t-s|} gives
 \[0<|x-y|=d+\eps-r\le 2\cdot\eps<\eps_0.\]
+
+\begin{wrapfigure}{r}{40mm}
+\centering
+\vskip-8mm
+\includegraphics{mppics/pic-40}
+\caption{A local geodesic.}
+\vskip-0mm
+\label{pic-40}
+\end{wrapfigure}
 
 There is a nonidentity isometry, say $\tau$, fixing $p$ and $z$.
 It fixes the unique geodesic $[pz]$ pointwise.
@@ -352,7 +343,7 @@ The assumptions of the theorem also imply that a reflection is an involution, me
 \parbf{Half-planes.}
 The first part of the following argument was already used by Benjamin Kagan~\cite[Satz~30]{kagan1902}.
 
-\begin{wrapfigure}[9]{r}{40mm}
+\begin{wrapfigure}{r}{40mm}
 \centering
 \vskip-0mm
 \includegraphics{mppics/pic-120}
@@ -390,6 +381,19 @@ By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
 By Iversen's theorem $M$ is isometric to the Euclidean plane or a rescaling of the hyperbolic plane.
 \qeds
+
+\paragraph{Remark on 2-point homogeneity.}
+There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point homogeneous and uniquely reflective, but not isometric to a plane.
+Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
+We omit the proof; a bit more is written in the arXiv version of this note.
+
+The completion of $W$ is not uniquely reflective.
+The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
+
+\medskip
+
+\noindent\textsc{Open question.}
+\textit{Does 2-point homogeneity suffice if the space is complete?}
 
 \paragraph{Acknowledgments.}
 We thank the anonymous referee for the helpful comments and an interesting question.
