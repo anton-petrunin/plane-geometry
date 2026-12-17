@@ -37,8 +37,6 @@ We use this idea to characterize the Euclidean and hyperbolic planes.
 Let us collect observations that single out the Euclidean plane $\EE^2$ and  the hyperbolic plane $\HH^2$ up to scale.
 They will lead us to the statement of our theorem.
 
-{
-
 \begin{wrapfigure}[13]{r}{40mm}
 \centering
 \vskip-2mm
@@ -49,14 +47,15 @@ They will lead us to the statement of our theorem.
 \end{wrapfigure}
 
 We assume that the reader is not afraid of metric spaces.
-Some familiarity with the Fig. \ref{H2checkers_334} should also help.
+Familiarity with the Fig. \ref{H2checkers_334} should also help.
 It shows tesselation of the hyperbolic plane by congruent isoseles triangles with angles $60\degree$, $60\degree$, and $45\degree$.
-One may think that $\HH^2$ is an open disc in the Eucliean plane with metric defined by travel time with speed limit $c\cdot (R^2-|o-x|^2)$ at every point $x$;
-here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $k=-4\cdot c^2\cdot R^2$).
-The shortest paths in this metric are arcs of circles perpendicular to the the boundary of the disc and segments of its diameters; the role of reflections is played by inversions in the these circles and Euclidan reflection in exteded diamteres.
-Thes desribed metric is due to Bernhard Riemann, the model to Eugenio Beltrami, and it is named after Henri Poincaré.
+Think of $\HH^2$ as an open disc in the Euclidean plane with distance measured by travel time and a speed limit of $c\cdot(R^2-|o-x|^2)$ at each point~$x$.
+Here $o$ is the center of the disc, $R$ is its radius, and $c$ is a positive constant (the corresponding hyperbolic plane has curvature $k=-4\cdot c^2\cdot R^2$).
+The shortest paths are segments of diameters or arcs of circles orthogonal to the boundary of the disc.
+The corresponding reflections are ordinary Euclidean reflections in the diameters and inversions in the circles.
 
-}
+The metric is due to Bernhard Riemann.
+The model is due to Eugenio Beltrami and is named after Henri Poincaré.
 
 \paragraph{Test spaces.}
 Along the way we will rule out seven test spaces:
@@ -64,10 +63,10 @@ Euclidean space $\EE^3$,
 the real line $\RR$,
 the unit interval $[0,1]$,
 the circle $\S^1$ and the sphere $\S^2$ with their angular metrics,
-the same sets with their chordal metrics: $\check\S^1$ and $\check\S^2$.
+and the same sets with their chordal metrics: $\check\S^1$ and $\check\S^2$.
 
 \paragraph{Geodesics.}
-Both planes $\EE^2$ and $\HH^2$ are geodesic spaces --- the definition follows.
+Both planes $\EE^2$ and $\HH^2$ are geodesic spaces, which we are about to define.
 
 A \emph{geodesic} in a metric space $M$ is a distance-preserving map from a real interval to $M$.
 We also call its image a geodesic and write $[xy]$ for a geodesic with endpoints $x$ and $y$.
@@ -90,21 +89,19 @@ The points in a triple may coincide, so 3-point homogeneity implies 2-point homo
 This time only the unit interval drops out. No isometry of $[0,1]$ takes an endpoint to the midpoint.%
 \footnote{A more interesting example is the projective plane $\RP^2$, which is the quotient space of $\S^2$ with antipodal points identified.
 It is geodesic and 2-point-homogeneous, but not 3-point-homogeneous.
-For the last claim, compare triples of edge directions in a regular tetrahedron:
-a triple of edges of a face and a triple of edges at a vertex.
-In both triples all pairwise distances are $\tfrac\pi3$, but only the first triple admits a common perpendicular direction; it corresponds to a point of $\RP^2$ at the distance $\tfrac\pi2$ from each point in the triple.}
-(The circle and the sphere with their chordal metrics are also 3-point-homogeneous, but they were dropped already.)
+For the last claim, compare the directions of the three edges of a face of a regular tetrahedron with those of the three edges at a vertex.
+In both triples all pairwise distances are $\tfrac\pi3$, but only the first triple admits a common perpendicular direction; it corresponds to a point of $\RP^2$ at distance $\tfrac\pi2$ from each point in the triple.}
+(The circle and the sphere with their chordal metrics are also 3-point-homogeneous, but we have already ruled them out.)
 We are left with four spaces: $\EE^3$, $\RR$, $\S^1$, and $\S^2$.
-
 
 \paragraph{Uniquely reflective spaces.}
 In both planes $\EE^2$ and $\HH^2$, reflection in a line containing two distinct points is the only nonidentity isometry that fixes them both.
 We call a metric space \emph{uniquely reflective} if for every pair of distinct points there is exactly one nonidentity isometry fixing both.
 
-In Euclidean space there are infinitely many isometries that fix any two distinct points.
-The same holds for a pair of antipodal points on $\S^2$ (and only for them).
+In $\EE^3$, any two distinct points are fixed by infinitely many isometries.
+On $\S^2$ this happens precisely for antipodal pairs.
 On the circle $\S^1$, only the identity fixes two distinct nonantipodal points.
-Similarly, on the real line, any isometry fixing two distinct points is the identity, so it is also not uniquely reflective.
+Similarly, on the real line, any isometry fixing two distinct points is the identity.
 (The same holds for the interval $[0,1]$, but it is already excluded.)
 No test spaces remain.
 
@@ -122,7 +119,7 @@ geodesic,
 and uniquely reflective.
 \end{thm}
 
-The theorem provides a short axiomatization of plane geometry and does it in purely metric terms.
+The theorem gives a short, purely metric axiomatization of plane geometry.
 The idea of building geometry on metric spaces has a long history.
 Jacques Tits classified connected 2-point-homogeneous geodesic spaces under the assumption of \textit{local compactness}~\cite{tits}.
 Herbert Busemann had earlier studied 3-point homogeneity~\cite{busemann}.
@@ -133,7 +130,7 @@ The following theorem of Birger Iversen \cite[p.~ix]{iversen} is a close relativ
 Iversen's theorem uses the term \emph{line}, which means an isometric copy of the real line~$\RR$ in a metric space;
 note that a line is a special case of a geodesic.
 It also uses the notion of a \emph{connected component} of a set in~$M$.
-This notion is defined in any topology textbook, but an intuitive idea of connectedness should be sufficient for  us --- think of the maximal connected pieces of the set.
+For our purposes, think of the connected components as the maximal connected pieces of the set.
 
 \begin{thm}{Iversen's classification theorem}
 A nontrivial metric space $M$ is isometric to the Euclidean plane or to a hyperbolic plane (up to rescaling) if it satisfies the following two axioms.
@@ -152,7 +149,7 @@ and there is an isometry of $M$ that fixes every point of the line and interchan
 \end{thm}
 
 The proof of this theorem occupies an appendix in Iversen's book, and it relies on several other results.
-Our proof uses Iversen's theorem; we construct lines and prove both Iversen's axioms.
+Our proof uses Iversen's theorem; we construct lines and  verify both of Iversen's axioms.
 
 \section*{Proof}
 
@@ -167,7 +164,7 @@ Our proof uses Iversen's theorem; we construct lines and prove both Iversen's ax
 \label{pic-10}
 \end{wrapfigure}
 
-Assume that a metric space $M$ satisfies the assumptions of our theorem.
+Let $M$ satisfy the hypotheses of our theorem.
 
 \parbf{Two distances.}
 Let $p,q\in M$ be two distinct points.
@@ -208,13 +205,16 @@ Let $0<|x-y|<\eps_0$.
 Choose points $\bar x\z\in [m_1p]$ and $\bar y\in [m_1q]$ at distance $\tfrac12\cdot|x-y|$ from $m_1$ (Fig.~\ref{pic-20}).
 Since $\bar x$ and $\bar y$ lie on a geodesic from $p$ to $q$ containing $m_1$, we have $|\bar x-\bar y|=|x-y|$.
 
+
+
+
 Suppose $x$ and $y$ have two midpoints, say $n_1$ and $n_2$.
 By 3-point homogeneity, there is an isometry
 $\iota$ sending $x\mapsto \bar x$, $y\mapsto \bar y$, and $n_1\mapsto m_1$.
 Note that $m_3=\iota(n_2)$ is also a midpoint of $p$ and $q$.
 Indeed,
 \[|p-m_3|\le |p-\bar x|+|\bar x-m_3|=\tfrac12\cdot|p-q|.\]
-Similarly, $|q-m_3|\le \tfrac12\cdot|p-q|$, and by the triangle inequality, we have equalities in both cases.
+Similarly, $|q-m_3|\le \tfrac12\cdot|p-q|$, and the triangle inequality forces equality in both cases.
 We have $m_3\ne m_1$ since $n_2\ne n_1$. Also $m_3\ne m_2$, since
 \[|m_3-m_1|\le |x-y|<\eps_0=|m_1-m_2|.\]
 Thus $m_1$, $m_2$, and $m_3$ are distinct midpoints of $p$ and $q$ --- a contradiction.
@@ -235,9 +235,9 @@ That is, if two geodesics $[xz]$ and $[xz']$ share a nontrivial initial segment 
 \end{wrapfigure}
 
 Suppose two geodesics $[xz]$ and $[xz']$ branch, and let $y$ be the branching point (Fig.~\ref{pic-30}).
-That is, $[xy]$ is the maximal common geodesic starting at $x$.
-We can slide $x$, $z$, and $z'$ along the geodesics closer to $y$.
-After this we can assume that $|x-z|\z=|x-z'|\z<\eps_0$.
+That is, $[xy]$ is their longest common initial segment.
+By sliding $x$, $z$, and $z'$ toward $y$ along their geodesics,
+we can assume that $|x-z|\z=|x-z'|\z<\eps_0$.
 Note that $z\ne z'$ since otherwise local uniqueness would imply that the two geodesics agree beyond $y$.
 
 By 3-point homogeneity, there is an isometry $\sigma$ fixing $x$ and $y$ and sending $z$ to~$z'$.
@@ -249,10 +249,10 @@ Thus $\sigma$ and $\tau$ are two distinct nonidentity isometries fixing $x$ and 
 
 \parbf{Lines.}
 Any geodesic can be extended to a \emph{local geodesic} $\gamma\colon\mathbb R\to M$; this means that sufficiently short segments of $\gamma$ are geodesics.
-Indeed, choose a terminal geodesic segment shorter than $\eps_0$.
+Indeed, choose a subsegment of our geodeic shorter than $\eps_0$.
 By 2-point homogeneity and local uniqueness, there is an isometry that maps its first half onto its second half in the same direction.
-Successive iterates of this isometry extend the curve by half the length of the segment at each step,
-and we can do the same at the other end.
+Iterating this isometry in both directions gives a local geodesic on $\RR$.
+Since geodesics do not branch, we recover the original geodesic on its entire domain.
 
 At this point $\gamma$ might still close up, like a great circle on the sphere.
 
@@ -280,13 +280,14 @@ Thus
 
 Suppose $d<\infty$.
 By continuity, \ref{eq:|t-s|} also holds when $|t-s|=d$.
-Choose a small $\eps>0$ (say $\eps<\tfrac12\cdot\min\{d,\eps_0\}$ will do) and consider the following points  (Fig.~\ref{pic-40}):
+Choose a small $\eps>0$ (any $\eps<\tfrac12\cdot\min\{d,\eps_0\}$ will do) and set
 \[p=\gamma(0),
 \quad x=\gamma(d+\eps),
 \quad r=|p-x|,
 \quad y=\gamma(r),
 \quad\text{and}\quad
-z=\gamma(\eps).\]
+z=\gamma(\eps);\]
+see Fig.~\ref{pic-40}.
 By the triangle inequality, $d-\eps\le r\le d$.
 Therefore \ref{eq:|t-s|} gives
 \[0<|x-y|=d+\eps-r\le 2\cdot\eps<\eps_0.\]
@@ -308,7 +309,7 @@ By the observation, $\tau$ fixes every point on $\gamma$.
 
 Since the points $x$ and $y$ are equidistant from $p$, there is another isometry $\sigma$ fixing $p$ and swapping $x$ and~$y$.
 It reverses the unique geodesic $[xy]$ and hence fixes its midpoint, say $m$.%
-\footnote{You might notice that $m=\gamma((d+\eps+r)/2)$, but it will not be used.
+\footnote{You might notice that $m=\gamma((d+\eps+r)/2)$, but we will not need this formula.
 On the unit sphere $d=\pi$ and $r=\pi-\eps$, so $m=\gamma(\pi)$ is precisely the antipode of $p$.}
 
 Since $m$ lies on $\gamma$, it is also fixed by $\tau$.
@@ -367,7 +368,7 @@ For $x\in\ell$, we have $|x-v|=|x-w|$ since $\sigma$ fixes $x$ and swaps $v$ and
 This common distance varies continuously with $x$;
 it equals $r_0=\tfrac12\cdot|v-w|$ at~$m$ and tends to infinity along either half-line from $m$.
 Thus for each $r>r_0$, each half-line contains a point at distance $r$ from both $v$ and~$w$.
-By the two-distances argument these are the only two such points in $M$.
+By the two-distances argument, these are the only two such points in $M$.
 For $r=r_0$ there is only the midpoint $m$, and $r<r_0$ is ruled out by the triangle inequality.
 
 Let
@@ -379,13 +380,13 @@ Thus $V$ and $W$ are the two connected components of $M\setminus\ell$, and $\sig
 
 By 2-point homogeneity, an isometry of $M$ can move $\ell$ to any given line.
 This proves Iversen's reflection axiom.
-By Iversen's theorem $M$ is isometric to the Euclidean plane or a rescaling of the hyperbolic plane.
+By Iversen's theorem, $M$ is isometric to the Euclidean plane or a rescaling of the hyperbolic plane.
 \qeds
 
 \paragraph{Remark on 2-point homogeneity.}
-There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point homogeneous and uniquely reflective, but not isometric to a plane.
+There is an infinite-dimensional subspace $W\subset L^4[0, 1]$ that is geodesic, 2-point-homogeneous, and uniquely reflective, but not isometric to a plane.
 Thus 3-point homogeneity cannot be replaced by 2-point homogeneity.
-We omit the proof; a bit more is written in the arXiv version of this note.
+We sketch the construction in the arXiv version of this note.
 
 The completion of $W$ is not uniquely reflective.
 The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact examples.
@@ -399,7 +400,8 @@ The classification of Tits \cite[IV.E.3.59]{tits} rules out such locally compact
 We thank the anonymous referee for the helpful comments and an interesting question.
 The first author acknowledges support from St. Petersburg State University (project no. 161726127). %???fix
 The second author thanks OpenAI for free access to its models under the ChatGPT for Academic Researchers program.
-We used AI (GPT-6.2 Astra) to discuss the proof, search the literature, translate, and edit the text.
+We used AI (GPT-6.2 Astra) to discuss the proof, search the literature,
+and help translate and edit the text.
 
 
 
